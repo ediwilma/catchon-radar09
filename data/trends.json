@@ -1,17 +1,47 @@
 {
- "updated": "2026-11-28T22:12:32.328037+00:00",
+ "updated": "2026-11-29T22:13:58.133471+00:00",
  "items": [
   {
-   "name_ko": "파바 제니 케이크",
-   "name_zh": "Pava Jenny Cake (제니 케이크)",
-   "brand": "파바",
-   "why_zh": "美國超紅後登陸韓國，SNS掀起話題，多家麵包店搶先上市",
+   "name_ko": "다이소 겨울 신상 (도시형 아이젠, 내복, 싱크대용품 등)",
+   "name_zh": "大創冬季新品（城市型冰爪、內衣、廚房用品等）",
+   "brand": "Daiso（大創）",
+   "why_zh": "多款新品持續品售，尤其是5000元冬季用品開賣即缺貨",
+   "category": "living",
+   "keyword": "다이소 품절 겨울신상",
+   "news": [
+    {
+     "title": "보이면 무조건 사세요! 11월 다이소 품절 대란템 6 - 하퍼스 바자 코리아",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03U1dRd25DSjB5ajQxRnZkUDNIRzBnWXQ2b3d4Nno0YXBGYl9BbXRjYkJQZzUwVjc0NVJ4V29mdUQ1SVVUdXJkX25sSXhQNFdZVTNpQXRrSHQ2dTQ?oc=5"
+    },
+    {
+     "title": "품절 대란 조짐…다이소서 단돈 3000원으로 이목 끄는 '신선 아이템' - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02LVVsTW1Nb2ZjYmhOR0VXYnlxUjJUbGhfSUR4NEVHOGREZ0dZVWw2QUJkVGI0TFFZOHhCNnU3aU4tM01ncGlYTGZrWE9TQnRJbDViSGVn?oc=5"
+    },
+    {
+     "title": "\"5000원짜리가 2만원?\"…다이소 갈 때마다 '품절' 뭐길래 - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRXRZc0s2dldYcHpGQTJWYm9rR0xfYVFXNkliOGZxV1JXZWd5SnpnUXlOSG5MejNpYkJnazdPQUFNcGtxV3NwcGZlcERILUxLbFpWcXBKb0hWZw?oc=5"
+    },
+    {
+     "title": "품절도 속출, '피해자'도 속출…다이소표 크리스마스 [해시태그] - 이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FdmxRcEFCTUJDODhEMTVCaWtWVEkzLTJ1c1JiOTlPTFp6SDJrbFVwRXl2VzdxU09ZRlFDTl9vZGQ2bG5KRmhCcTRyYlFseWNhOU5Mbg?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "제니 케이크 (제니가 고른 미국 블랙초코 케이크)",
+   "name_zh": "Jenny蛋糕（美國黑巧克力蛋糕）",
+   "brand": "Panera Bread / 파리바게뜨",
+   "why_zh": "BLACKPINK成員Jenny在美國選購引發話題，韓國引進後SNS瘋傳熱賣",
    "category": "food",
-   "keyword": "제니 케이크",
+   "keyword": "제니 케이크 블랙초코",
    "news": [
     {
      "title": "美서 대박 난 '제니 케이크' 한국 온다…파바, 초코 열풍 잇는다 - 조세일보",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZQXdOMFl6OENSQUUwX3RqYzB0akRZY0lTWVdIU093X3Qxam56Z0RQVk9RWmpfMHVzNDNJSGt5TlFrdDAydW9pY0FWcy10Nm8zVEdOR2xXaWRRelZTdlkzUllieWkySWxydE9pV0kyNFdzUWpM?oc=5"
+    },
+    {
+     "title": "파리바게뜨, SNS에서 화제된 ‘미국에서 온 블랙초코 케이크’ 출시 - 푸드투데이",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kd1JuUUJhdDlEWVpPNEUzVEU2bFN0ZzM4ak1rbXJGVEpkQkZvZU5RQVI5UGQ4Mk5JZlU5U1Z4MGhDbDJ1TnBYY2dMYWxjTEg4LVhhbU5rSk1pWHlRM2lFaWZUcTN0QQ?oc=5"
     },
     {
      "title": "제니가 골랐다 하면 '대박'…美서 난리 난 케이크 한국 온다 - 한국경제",
@@ -24,48 +54,12 @@
    ]
   },
   {
-   "name_ko": "파리바게뜨 블랙초코 케이크",
-   "name_zh": "Paris Baguette 黑巧克力蛋糕",
-   "brand": "파리바게뜨",
-   "why_zh": "美國話題甜點引風潮，國內首度上市，SNS造成討論",
-   "category": "food",
-   "keyword": "블랙초코 케이크",
-   "news": [
-    {
-     "title": "파리바게뜨, SNS에서 화제된 ‘미국에서 온 블랙초코 케이크’ 출시 - 푸드투데이",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kd1JuUUJhdDlEWVpPNEUzVEU2bFN0ZzM4ak1rbXJGVEpkQkZvZU5RQVI5UGQ4Mk5JZlU5U1Z4MGhDbDJ1TnBYY2dMYWxjTEg4LVhhbU5rSk1pWHlRM2lFaWZUcTN0QQ?oc=5"
-    },
-    {
-     "title": "SNS서 화제 된 미국 케이크…파리바게뜨, 블랙초코 제품 국내 출시 - 중앙이코노미뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tbXoxNnl5bWtZb0tlQUpWOHdFTGlEamNxVkhOejBuV21DQzI0XzUwMHN1VXpuYXM4SGZkbmh0NVFsM1htd1E0REY3bEhyNTZXQ1ExbTJ2ZEtSaEY4TnNZQkRTX3o2NE15RXRPSFkxaWEzUQ?oc=5"
-    },
-    {
-     "title": "초코쫀득츄러스 인기 이어간다…파리바게뜨, '블랙초코 케이크' 출시 - 머니투데이 - 머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtUkVqbld6V1laa2xraTQ5RDNfdHJpb3hKQjVBZVAzczJnaGxlMVlsRDJKc1YxT2xhRW1SeXU4ZkszMzdrMGxrNVAxekRHYU9USlJydWxkWWhzTVBUa0syMmFDVk01bUstVEpMRFkxc9IBb0FVX3lxTFAtUkVqbld6V1laa2xraTQ5RDNfdHJpb3hKQjVBZVAzczJnaGxlMVlsRDJKc1YxT2xhRW1SeXU4ZkszMzdrMGxrNVAxekRHYU9USlJydWxkWWhzTVBUa0syMmFDVk01bUstVEpMRFkxcw?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "GS25 식물원 김밥",
-   "name_zh": "GS25 植物園紫菜飯卷",
-   "brand": "GS25",
-   "why_zh": "上市一個月銷售100萬個，受2030女性熱烈好評",
-   "category": "food",
-   "keyword": "식물원 김밥",
-   "news": [
-    {
-     "title": "GS25, '식물원 김밥' 한 달 만에 100만개 판매…\"2030 여성 뜨거운 호응\" - 비즈월드",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BcGtiak0yaTd3VGhxRDgwSFVoUmxGaGNVNXNfejBFZDhleG5OVXhCZ21wb19LSGVELVV2bkVhaldnWnR6S2tKbDVJTHgwNl9pVjdhampEOVJFSDcxSFZOSXRwYWxGekxWdlE?oc=5"
-    }
-   ]
-  },
-  {
    "name_ko": "에너지젤",
-   "name_zh": "能量膠（Energy Gel）",
-   "brand": "식품업계 여러 브랜드",
-   "why_zh": "跑步風潮帶動銷售，食品業爭相推出新產品",
+   "name_zh": "能量膠",
+   "brand": "Multiple brands",
+   "why_zh": "跑步風潮帶動銷售，食品業者陸續推出新產品",
    "category": "food",
-   "keyword": "에너지젤",
+   "keyword": "에너지젤 러닝",
    "news": [
     {
      "title": "러닝 열풍에 '에너지젤' 인기…식품업계 앞다퉈 신제품 출시 - 매일경제",
@@ -78,12 +72,52 @@
    ]
   },
   {
-   "name_ko": "롯데리아 K-준 포테이토",
-   "name_zh": "樂天利亞 K-June 馬鈴薯",
-   "brand": "롯데리아",
-   "why_zh": "新菜單採用青年農夫自種馬鈴薯，強調在地食材",
+   "name_ko": "크리스마스 케이크",
+   "name_zh": "聖誕節蛋糕",
+   "brand": "세븐일레븐、便利商店",
+   "why_zh": "聖誕節臨近，各便利商店提前預售，部分已品售，優惠最高30折",
    "category": "food",
-   "keyword": "K-준 포테이토",
+   "keyword": "크리스마스 케이크 예약",
+   "news": [
+    {
+     "title": "크리스마스 케이크 벌써 품절 대란…1만원대부터 최대 30% 할인까지 ‘예약 전쟁’ - 세계일보",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OazJWTGItNXdVMnkyRTNtMGplWWQ5al9wYno2SUM2V25TR3ZobGpiekd5Zkx1NHdISWhaOGJ1QXY4bVRpQUtZa1ZiTVRLUHRpUE14NtIBVEFVX3lxTE1OazJWTGItNXdVMnkyRTNtMGplWWQ5al9wYno2SUM2V25TR3ZobGpiekd5Zkx1NHdISWhaOGJ1QXY4bVRpQUtZa1ZiTVRLUHRpUE14Ng?oc=5"
+    },
+    {
+     "title": "세븐일레븐, 연말 맞이 소용량 프리미엄 케이크 출시…호텔·IP 협업 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NcHFHY1BVdXA0blhPcVRLZF9HbllMZmJKS20waXpFT0VKbmJBSEk2M29iLW1UUXBsSVV0OENGNE1BR3RCdDk4a3JBWUlrUQ?oc=5"
+    },
+    {
+     "title": "세븐일레븐, 연말 1~2인 가구 위한 프리미엄 케이크 선봬 - 이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wdW5ZVXBkVi1qb3ctUEtxTlVuWXdpNnVpaU13MWlJRmJtdllUcERla1BZUkdONHlCTFNKUmRuYTFmRnpSZGh5eldvNTB3b2hZVXk0VQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "이마트24 퓨전 떡 (피자설기·과일모찌)",
+   "name_zh": "易買得24便利店融合年糕（披薩年糕、水果麻糬）",
+   "brand": "이마트24",
+   "why_zh": "便利店首推融合年糕新品，創新口味引發關注",
+   "category": "food",
+   "keyword": "이마트24 퓨전 떡",
+   "news": [
+    {
+     "title": "\"피자설기·과일모찌 편의점에서\"…이마트24, 퓨전 떡 3종 출시 - 머니투데이 - 머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yOUlTclVMNUdxSkZZdjdiSVdKakstVVZZcHk1clU4TVE1NEFmYWdIU2lFMGV5Uzk0WU9sSFlnSjdBb1JNcGdzR2dQUzZWMzIyNEQ3M2R0TFJQb0Z1MmExZE9qTFBBWi1ZbURSYWRUTdIBb0FVX3lxTE1yOUlTclVMNUdxSkZZdjdiSVdKakstVVZZcHk1clU4TVE1NEFmYWdIU2lFMGV5Uzk0WU9sSFlnSjdBb1JNcGdzR2dQUzZWMzIyNEQ3M2R0TFJQb0Z1MmExZE9qTFBBWi1ZbURSYWRUTQ?oc=5"
+    },
+    {
+     "title": "이마트24, 피자설기·과일모찌 등 이색 퓨전 떡 3종 출시 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nNHJhZnE4M3ZsZ3VwTE9MaFNQUk1PVnBtaW9OZnB4OUJVRHFfM3RBbGFWY0o1d29QNEF3WTZrM2JaRVVhT0duMGY5WnZKMFhGWEZDNUhianNEX3NoRGR5SdIBYEFVX3lxTE1nNHJhZnE4M3ZsZ3VwTE9MaFNQUk1PVnBtaW9OZnB4OUJVRHFfM3RBbGFWY0o1d29QNEF3WTZrM2JaRVVhT0duMGY5WnZKMFhGWEZDNUhianNEX3NoRGR5SQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "롯데리아 K-준 포테이토",
+   "name_zh": "樂天利亞 K-June馬鈴薯",
+   "brand": "롯데리아",
+   "why_zh": "新菜單採用青年農民栽培馬鈴薯，主打在地食材",
+   "category": "food",
+   "keyword": "롯데리아 감자 신메뉴",
    "news": [
     {
      "title": "롯데리아, 신메뉴 ′K-준 포테이토′ 출시...청년농부 재배 감자 활용 - KPI뉴스",
@@ -92,10 +126,108 @@
    ]
   },
   {
+   "name_ko": "피지 연보라향 라인업 (섬유유연제·탈취제)",
+   "name_zh": "Fijи淡紫香氣系列（衣物柔軟劑、除臭劑）",
+   "brand": "LG생활건강",
+   "why_zh": "SNS話題商品香氣擴大產品線，推出新品類",
+   "category": "living",
+   "keyword": "피지 연보라 라벤더",
+   "news": [
+    {
+     "title": "LG생활건강, SNS 화제 ‘피지 연보라향’ 라인업 확대…섬유유연제·탈취제 출시 - 나눔경제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTG1rMXpFb2w1UV9FQXdMWk16aGFWbzNQdFdWYi1RaHBSR0RaX1Q4aWhKZWhQbEZlT2xtYVk4NkFYR09QZ0FkUkI4VFVxbVBLanBSV2NON1g3RHdfRnJxVThZUno0YkdNU2hybA?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "룩옵티컬 메탈안경 '루키'",
+   "name_zh": "Look Optical金屬眼鏡'Rookie'",
+   "brand": "룩옵티컬",
+   "why_zh": "跟風超划算金屬眼鏡風潮，推出2萬元新品",
+   "category": "fashion",
+   "keyword": "룩옵티컬 메탈안경",
+   "news": [
+    {
+     "title": "룩옵티컬, 메탈안경 2만원대 갓성비 열풍타고 ‘NEW 루키’ 전격 출시 - 한국안경신문",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfOVM3TXFqSWNEQjh3QzNJODA2Q0h5Sk1sNFEtNl93TWhpdnZTUmp0VjVMSWIwM1BLSDdWVDFOZm1JS004aXQ0T1NPNk1nenZzOVVLdEN1UnBsb1VJMnVIVzdHVmw5bjFKQjFvTdIBcEFVX3lxTE5VLWdZT3p4WWhIZDVnR3NCX0UyZUVOdC11dGhkcG9aWXpmalhCNURrQ2U2RkItX3FJaW52RU1DaGpXRUkyWmlZeE5uVlpvVm1HUTNyT21KSmdWN3gtTjREZlhmS0NkRHl4Mkhkc096NDQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "프로스펙스 플러버 라이트 3",
+   "name_zh": "Prospecs Flubber Light 3運動鞋",
+   "brand": "프로스펙스",
+   "why_zh": "跑步風潮帶動專業運動鞋市場成長，推出新款",
+   "category": "fashion",
+   "keyword": "프로스펙스 플러버 워킹화",
+   "news": [
+    {
+     "title": "러닝 열풍에 전문화되는 스포츠화 시장…프로스펙스, 워킹화 '플러버 라이트 3' 출시 - 스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GVnBKQVUxbzEzT0FTZ2NlR3poOWdJQTBER2w3ZUI2cWZVNDJpZHUtYlpxaEMxd3FQam5qbjcyOUtQaUpmcnlLQ1pRcHRQOUVVX1B0RXhBNTlFMlV2MDZCTnUwb1E4QVdqb2dUdm9XckxUd1hVX0dlaTE2YTBRbVk?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "보다나 에어 볼륨스타일러",
+   "name_zh": "Bodana 空氣蓬鬆捲髮器",
+   "brand": "보다나",
+   "why_zh": "新款捲髮器在Olive Young熱賣",
+   "category": "beauty",
+   "keyword": "보다나 볼륨스타일러",
+   "news": [
+    {
+     "title": "보다나, 에어 기능 탑재한 볼륨스타일러로 올리브영서 호응 - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZTERUQnBMNUZONTFES2szcGFJZzhPcEdKZS02RW9oWXRRVnhFMV8tbHNTSjNIMzViSW1oTlItTzNzdnFhazgzeDJ0Ni1hRGtkMk96X2NR?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "바이브랩 PDRN 두피앰플",
+   "name_zh": "VibreLab PDRN頭皮安瓶",
+   "brand": "바이브랩",
+   "why_zh": "正式上市8天內完售，轉為預約販售",
+   "category": "beauty",
+   "keyword": "바이브랩 PDRN 두피",
+   "news": [
+    {
+     "title": "바이브랩 PDRN 두피앰플, 정식 출시 8일 만에 완판… 예약판매 전환 - 패션비즈",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPNldvemVuTXBYanFBc2JvRm1Xejd6NEJUMnJBNlA0LVF2MGxMcTRfWUVramEyUm81dEhMLV9yU2x4dGtQZmJ4STdXUTdQRF9h?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "릴리바이레드 러브빔 치크밤",
+   "name_zh": "Lily by Red Love Beam頰彩膏",
+   "brand": "릴리바이레드",
+   "why_zh": "新代言人香港演員，推出新款唇頰商品",
+   "category": "beauty",
+   "keyword": "릴리바이레드 치크밤",
+   "news": [
+    {
+     "title": "홍은채 릴리바이레드 모델 발탁, 러브빔 치크밤 캠페인 공개 - PAP Magazine",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WeVR6VW1nOFgzSlNhRExRVl9DYi0zNThOelhublJ6WnRBX1luUEU1ck1oTmNaR0JGa0ZkNHpwVjZVUGRDSGFxRE1BWWd1RFdmNzNsTnhjZjdhQ0t2cnhJbUlIcVlVR2c3LTAwdXhtMzZDR1dKWmtj?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "시크 하이체어 '씨티'",
+   "name_zh": "SEEC兒童高腳餐椅'City'",
+   "brand": "시크(SEEK)",
+   "why_zh": "初批完售，第一波預購也售完，啟動第二波預購",
+   "category": "kids",
+   "keyword": "시크 하이체어 씨티",
+   "news": [
+    {
+     "title": "시크(SEEC), 하이체어 ‘씨티’ 초도 물량 이어 1차 예약판매까지 완판… 2차 예약판매 돌입 - 베이비뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zdy1EWWUxZ3g3NkFnMTloLVlRSnhweVpaX2xFNWY2a1NyMDE4MXBLNHNlNTFXQ3piMWkxRXAweWNhOGNrTTNYcHA5SVU0dllMckVES2k5UUV0R005NVF0dnNXWVN4MTFOOG1oaQ?oc=5"
+    }
+   ]
+  },
+  {
    "name_ko": "칸쵸 호빵",
-   "name_zh": "Kancho 鮮奶油麵包",
-   "brand": "롯데",
-   "why_zh": "從小零食升級為大型甜點，掀起名字尋找大作戰話題",
+   "name_zh": "Kancho軟歡零食",
+   "brand": "칸초",
+   "why_zh": "從小零食推出大版本，名字尋找活動引發話題",
    "category": "food",
    "keyword": "칸쵸 호빵",
    "news": [
@@ -106,160 +238,20 @@
    ]
   },
   {
-   "name_ko": "세븐일레븐 프리미엄 케이크",
-   "name_zh": "7-Eleven 高級蛋糕",
-   "brand": "세븐일레븐",
-   "why_zh": "針對1-2人家庭推出小份量高級蛋糕，與飯店及IP合作",
+   "name_ko": "초저가 붕어빵",
+   "name_zh": "超低價鯛魚燒",
+   "brand": "Various local vendors",
+   "why_zh": "1/4價格引發SNS熱議，全國排隊購買",
    "category": "food",
-   "keyword": "프리미엄 케이크",
+   "keyword": "초저가 붕어빵 성지",
    "news": [
     {
-     "title": "세븐일레븐, 연말 1~2인 가구 위한 프리미엄 케이크 선봬 - 이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wdW5ZVXBkVi1qb3ctUEtxTlVuWXdpNnVpaU13MWlJRmJtdllUcERla1BZUkdONHlCTFNKUmRuYTFmRnpSZGh5eldvNTB3b2hZVXk0VQ?oc=5"
+     "title": "\"1개 살 돈으로 4개 산다\" 입소문에 북새통…초저가 붕어빵 성지 어디[지금사는방식] - 아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zb1dpdkhYd29DaVhYWDBFZzA2Q3V2UFljaHZ1RVZhNll6VVhPLU5BUzBUMlN4T3MzbkRZdzFDaTZRaTRFSWtZVWF3M0c0UVZQUExaM2kxVEVOanZ3bmJERw?oc=5"
     },
     {
-     "title": "세븐일레븐, 연말 맞이 소용량 프리미엄 케이크 출시…호텔·IP 협업 - 전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NcHFHY1BVdXA0blhPcVRLZF9HbllMZmJKS20waXpFT0VKbmJBSEk2M29iLW1UUXBsSVV0OENGNE1BR3RCdDk4a3JBWUlrUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "다이소 크리스마스 블록",
-   "name_zh": "Daiso 聖誕積木",
-   "brand": "다이소",
-   "why_zh": "8種聖誕裝飾用品全數售罄，掀起購物熱潮",
-   "category": "living",
-   "keyword": "다이소 크리스마스",
-   "news": [
-    {
-     "title": "보이면 무조건 사세요! 11월 다이소 품절 대란템 6 - 하퍼스 바자 코리아",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03U1dRd25DSjB5ajQxRnZkUDNIRzBnWXQ2b3d4Nno0YXBGYl9BbXRjYkJQZzUwVjc0NVJ4V29mdUQ1SVVUdXJkX25sSXhQNFdZVTNpQXRrSHQ2dTQ?oc=5"
-    },
-    {
-     "title": "품절 대란 조짐…다이소서 단돈 3000원으로 이목 끄는 '신선 아이템' - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02LVVsTW1Nb2ZjYmhOR0VXYnlxUjJUbGhfSUR4NEVHOGREZ0dZVWw2QUJkVGI0TFFZOHhCNnU3aU4tM01ncGlYTGZrWE9TQnRJbDViSGVn?oc=5"
-    },
-    {
-     "title": "품절도 속출, '피해자'도 속출…다이소표 크리스마스 [해시태그] - 이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FdmxRcEFCTUJDODhEMTVCaWtWVEkzLTJ1c1JiOTlPTFp6SDJrbFVwRXl2VzdxU09ZRlFDTl9vZGQ2bG5KRmhCcTRyYlFseWNhOU5Mbg?oc=5"
-    },
-    {
-     "title": "다이소 크리스마스 블록 8종 품절…5천원 제품 재고 확인법 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BeGkzdmFtWHROUmZQeENlcGU0VHlZZlFueEZLNEVxVktwMWpzYUhRUWJFNWJ6cU43Q3o3SFRvRTY5Q3pxMGJqM3BYS0xmdnkxNnRYa21xbGJTOElXWmtnWGR6QmJCMncwRl84?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "다이소 겨울 신상",
-   "name_zh": "Daiso 冬季新品",
-   "brand": "다이소",
-   "why_zh": "5000元冬季新品上市後迅速售罄，包括睡衣外套等保暖用品",
-   "category": "living",
-   "keyword": "다이소 겨울 신상",
-   "news": [
-    {
-     "title": "“다이소에 이런 것도 팔았어?”…갑자기 추워지자 동난 ‘도시형 아이젠’ - 매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvcWhiazYzUlYxNmNKbjQ0b3JhTlRPbmpsN2RsZE9WVWlROUxGYXA5elphVnZuNE1tRTBXMGlNSUZTM0cyWVh6cDVuOU1QNGJjWENiZXJn?oc=5"
-    },
-    {
-     "title": "다이소 일냈네…벌써 품절 뜬 2000원짜리 ‘겨울 신상’ 정체 - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tRXhhdjdMYVJQaG11VEl3VEtCSTZScVZGZlV6Q3g2UEhIS0M2ak8tb3V0SGQ1M1VtMjRSZE5sYVVQa2JPNnh3dzhKVW5nWGxwMWVEWlJR?oc=5"
-    },
-    {
-     "title": "잠옷 위에 이거 하나 걸치면 끝…다이소가 5000원에 내놓은 '겨울 신상' - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tS21lbUMwOXg3MWZHVjB6WnlrZHBUVDhVM1pJNTNkYmlhemJkR2hoTUdjSDBhWGQtVHVtQ3l6WE5FNnYwMVk5VmxsUlJ5X2IyOE1XbjBn?oc=5"
-    },
-    {
-     "title": "하나만 있어도 주방이 달라진다…다이소서 5000원에 선보인 싱크대 '필수템' - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92Wk9jS1djZWVmUTNEVGRULU1ZbUpHU0l2YXZFeFVLNDVSS2x4N3FFb3ZIRTlfMjJoX3l1Mm5KZExMT0RrNzJhZG04QUE1UHRlcE5vOGtR?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "LG생활건강 피지 향 유연제·탈취제",
-   "name_zh": "LG生活健康 Fiji香味柔軟精·除臭劑",
-   "brand": "LG생활건강",
-   "why_zh": "SNS話題香氛系列擴展產品線，推出新香味（連保拉香、白麝香）",
-   "category": "living",
-   "keyword": "피지 향",
-   "news": [
-    {
-     "title": "LG생활건강, SNS 화제 ‘피지 연보라향’ 라인업 확대…섬유유연제·탈취제 출시 - 나눔경제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTG1rMXpFb2w1UV9FQXdMWk16aGFWbzNQdFdWYi1RaHBSR0RaX1Q4aWhKZWhQbEZlT2xtYVk4NkFYR09QZ0FkUkI4VFVxbVBLanBSV2NON1g3RHdfRnJxVThZUno0YkdNU2hybA?oc=5"
-    },
-    {
-     "title": "LG생활건강, ′피지 모락셀라′ 화이트머스크향 유연제·탈취제 출시 - KPI뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tSTU3aXlEN2tkRmhnSHdsd25JelBzU1c1QlVscU9oYUJIekJrYThpSjVtQ3FQZzl4Tml0SVF1S0Y3RWtFNVhYRGVfNzNMSHpnamg40gFTQVVfeXFMT21JNTdpeUQ3a2RGaGdId2x3bkl6UHNTVzVCVWxxT2hhQkh6QmthOGlKNW1DcVBnOXhOaXRJUXVLRjdFa0U1WFhEZV83M0xIemdqaDg?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "바이브랩 PDRN 두피앰플",
-   "name_zh": "Vivrlab PDRN頭皮精華液",
-   "brand": "바이브랩",
-   "why_zh": "正式上市8天內完售，轉向預訂販售模式",
-   "category": "beauty",
-   "keyword": "PDRN 두피앰플",
-   "news": [
-    {
-     "title": "바이브랩 PDRN 두피앰플, 정식 출시 8일 만에 완판… 예약판매 전환 - 패션비즈",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPNldvemVuTXBYanFBc2JvRm1Xejd6NEJUMnJBNlA0LVF2MGxMcTRfWUVramEyUm81dEhMLV9yU2x4dGtQZmJ4STdXUTdQRF9h?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "보다나 에어 볼륨스타일러",
-   "name_zh": "Bodana Air 蓬鬆造型器",
-   "brand": "보다나",
-   "why_zh": "搭載Air功能的新型造型器，在Olive Young獲得良好迴響",
-   "category": "beauty",
-   "keyword": "에어 볼륨스타일러",
-   "news": [
-    {
-     "title": "보다나, 에어 기능 탑재한 볼륨스타일러로 올리브영서 호응 - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZTERUQnBMNUZONTFES2szcGFJZzhPcEdKZS02RW9oWXRRVnhFMV8tbHNTSjNIMzViSW1oTlItTzNzdnFhazgzeDJ0Ni1hRGtkMk96X2NR?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "릴리바이레드 러브빔 치크밤",
-   "name_zh": "Lilly by Red Love Beam腮紅膏",
-   "brand": "릴리바이레드",
-   "why_zh": "新代言人洪은채合作推出新款腮紅膏產品",
-   "category": "beauty",
-   "keyword": "러브빔 치크밤",
-   "news": [
-    {
-     "title": "홍은채 릴리바이레드 모델 발탁, 러브빔 치크밤 캠페인 공개 - PAP Magazine",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WeVR6VW1nOFgzSlNhRExRVl9DYi0zNThOelhublJ6WnRBX1luUEU1ck1oTmNaR0JGa0ZkNHpwVjZVUGRDSGFxRE1BWWd1RFdmNzNsTnhjZjdhQ0t2cnhJbUlIcVlVR2c3LTAwdXhtMzZDR1dKWmtj?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "룩옵티컬 메탈안경",
-   "name_zh": "Look Optical 金屬眼鏡",
-   "brand": "룩옵티컬",
-   "why_zh": "2萬元代金屬眼鏡CP值超高，推出新款產品",
-   "category": "fashion",
-   "keyword": "메탈안경",
-   "news": [
-    {
-     "title": "룩옵티컬, 메탈안경 2만원대 갓성비 열풍타고 ‘NEW 루키’ 전격 출시 - 한국안경신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfOVM3TXFqSWNEQjh3QzNJODA2Q0h5Sk1sNFEtNl93TWhpdnZTUmp0VjVMSWIwM1BLSDdWVDFOZm1JS004aXQ0T1NPNk1nenZzOVVLdEN1UnBsb1VJMnVIVzdHVmw5bjFKQjFvTdIBcEFVX3lxTE5VLWdZT3p4WWhIZDVnR3NCX0UyZUVOdC11dGhkcG9aWXpmalhCNURrQ2U2RkItX3FJaW52RU1DaGpXRUkyWmlZeE5uVlpvVm1HUTNyT21KSmdWN3gtTjREZlhmS0NkRHl4Mkhkc096NDQ?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "프로스펙스 플러버 라이트 3",
-   "name_zh": "Prospecs Plover Light 3 運動鞋",
-   "brand": "프로스펙스",
-   "why_zh": "跑步風潮帶動專業運動鞋市場，推出新款行走鞋",
-   "category": "fashion",
-   "keyword": "플러버 라이트",
-   "news": [
-    {
-     "title": "러닝 열풍에 전문화되는 스포츠화 시장…프로스펙스, 워킹화 '플러버 라이트 3' 출시 - 스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GVnBKQVUxbzEzT0FTZ2NlR3poOWdJQTBER2w3ZUI2cWZVNDJpZHUtYlpxaEMxd3FQam5qbjcyOUtQaUpmcnlLQ1pRcHRQOUVVX1B0RXhBNTlFMlV2MDZCTnUwb1E4QVdqb2dUdm9XckxUd1hVX0dlaTE2YTBRbVk?oc=5"
+     "title": "\"4분의 1 가격\" SNS 입소문에 전국서 우르르…초저가 붕어빵 성지 어디[지금사는방식] - 아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHMHA2SkF4OEhaZWNBZ1JZclUteFlKeGxHMDYxQlpEd3EwR3R4R2UwalVfQlI3dTdpLWZVUUw1R0lSVEhvNG9Gd0htODVoeXNvNmM2ZVZuRmFPQ1pSc3NEWDV5Tml0YlQ1R2hBU3QzUllyN1RW?oc=5"
     }
    ]
   }
