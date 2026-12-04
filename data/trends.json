@@ -1,39 +1,13 @@
 {
- "updated": "2026-12-03T07:35:09.084813+00:00",
+ "updated": "2026-12-04T07:25:38.471720+00:00",
  "items": [
-  {
-   "name_ko": "다이소 5000원 패딩 조끼",
-   "name_zh": "Daiso 5000韓元羽絨背心",
-   "brand": "다이소",
-   "why_zh": "超低價格引發搶購熱潮，全尺寸品售",
-   "category": "fashion",
-   "keyword": "다이소 패딩 조끼",
-   "news": [
-    {
-     "title": "\"패딩이 단돈 5000원?\" 다이소 겨울옷 품절 대란…매장별 재고 확인 방법은? - 나남뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EZ0NlSEtsQ3cxZEJnNjNPalc5ME5uZ1RldVo4R19yRUNZRV9yeHFkS2FOaDAxR2hQYUZTWFYyeVhDanE5RDN3SGhqOTdjODRGYjEwS0RMS3RNSDN3UFdWLTI0eU1ITUhyN3pTeg?oc=5"
-    },
-    {
-     "title": "\"5만원짜리보다 낫다\"…다이소 또 '초대박' 터트렸다 [트렌드+] - 한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mZ254UTU4MFBBMUpiSkpEX1A4WXlkQlA5TEh2c1UweDN4alZrLVZMaVJzbzQtNDNhY0hCR2x6NkljNEJ4WkZvWXg4QkJLSlhfdkN5dVpzT0xhQQ?oc=5"
-    },
-    {
-     "title": "“이젠 다이클로다” 5000원짜리 패딩 조끼 전 사이즈 품절…다이소 또 일냈다 - 서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wSkk4RVlqUUx6Yno2bmU2blpTZjJqR0VnZDRxdC1OLVpXY3VRTXZ1ZDh6dmg1WFBTQ1QyZEtXMGFIMnJDeHpPN2daaERDZEs4UkHSAVNBVV95cUxPWHpiaU11aDhCcGtHQ3VqcFhDd0pDZW1TMTZQa0hQbWFvUHUtSFc2b1VvQUZ2UDItcGEwc1lwT2JVRlQ1Y0F5VWdTTE05TlZpMmp3aw?oc=5"
-    },
-    {
-     "title": "5000원 패딩 조끼 품절…다이소, 초저가 겨울 의류 시장 공략 - 더퍼블릭",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iYkZMamZRaTJTTWNiR0llYy1TMUZfVklrUFRzY080MFhZSzdLTEVFRjc5dWh5N0dXZ2hhSnEwODM5M2JORktKdEc0MFFZZVFBd2JQeVVicTdDNFlhQnM3bzVncnlfRFQwbUxB0gFvQVVfeXFMTU94QXBEbVZIOW1UTTN6ejI3LU5icXdUdUpEWURtLTNsdEpxdk5DelVncV8tOWFDazRhbEE0WmNKeXo1VS10M09QSnlyc1dPSGJMUzlYTXUxdGVtd0o5WW1xbEpvSGhTd2hHVWxLSjM0?oc=5"
-    }
-   ]
-  },
   {
    "name_ko": "스타벅스 곰돌이 컵",
    "name_zh": "星巴克熊熊杯",
-   "brand": "스타벅스",
-   "why_zh": "新年限定款開售半天售完，凌晨排隊搶購",
+   "brand": "Starbucks",
+   "why_zh": "新季節推出，凌晨3點開始排隊，限購1人2個，開賣即品售",
    "category": "other",
-   "keyword": "스타벅스 곰돌이",
+   "keyword": "스타벅스 곰돌이 컵",
    "news": [
     {
      "title": "새벽 3시부터 줄섰다…스타벅스 곰돌이 컵, 올해도 품절 대란 - 지디넷코리아",
@@ -46,13 +20,121 @@
    ]
   },
   {
-   "name_ko": "삼계탕라면 (봉지면)",
-   "name_zh": "蔘雞湯拉麵",
-   "brand": "농심",
-   "why_zh": "日本反向代購熱銷商品，改版為便利商店販售",
-   "category": "food",
-   "keyword": "삼계탕라면",
+   "name_ko": "다이소 5000원 패딩 조끼",
+   "name_zh": "Daiso 5000韓元羽絨背心",
+   "brand": "Daiso",
+   "why_zh": "超低價格全尺寸品售，消費者瘋狂搶購的爆紅商品",
+   "category": "fashion",
+   "keyword": "다이소 패딩 조끼",
    "news": [
+    {
+     "title": "\"패딩이 단돈 5000원?\" 다이소 겨울옷 품절 대란…매장별 재고 확인 방법은? - 나남뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EZ0NlSEtsQ3cxZEJnNjNPalc5ME5uZ1RldVo4R19yRUNZRV9yeHFkS2FOaDAxR2hQYUZTWFYyeVhDanE5RDN3SGhqOTdjODRGYjEwS0RMS3RNSDN3UFdWLTI0eU1ITUhyN3pTeg?oc=5"
+    },
+    {
+     "title": "“이젠 다이클로다” 5000원짜리 패딩 조끼 전 사이즈 품절…다이소 또 일냈다 - 서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wSkk4RVlqUUx6Yno2bmU2blpTZjJqR0VnZDRxdC1OLVpXY3VRTXZ1ZDh6dmg1WFBTQ1QyZEtXMGFIMnJDeHpPN2daaERDZEs4UkHSAVNBVV95cUxPWHpiaU11aDhCcGtHQ3VqcFhDd0pDZW1TMTZQa0hQbWFvUHUtSFc2b1VvQUZ2UDItcGEwc1lwT2JVRlQ1Y0F5VWdTTE05TlZpMmp3aw?oc=5"
+    },
+    {
+     "title": "5000원 패딩 조끼 품절…다이소, 초저가 겨울 의류 시장 공략 - 더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iYkZMamZRaTJTTWNiR0llYy1TMUZfVklrUFRzY080MFhZSzdLTEVFRjc5dWh5N0dXZ2hhSnEwODM5M2JORktKdEc0MFFZZVFBd2JQeVVicTdDNFlhQnM3bzVncnlfRFQwbUxB0gFvQVVfeXFMTU94QXBEbVZIOW1UTTN6ejI3LU5icXdUdUpEWURtLTNsdEpxdk5DelVncV8tOWFDazRhbEE0WmNKeXo1VS10M09QSnlyc1dPSGJMUzlYTXUxdGVtd0o5WW1xbEpvSGhTd2hHVWxLSjM0?oc=5"
+    },
+    {
+     "title": "잠옷 위에 이거 하나 걸치면 끝…다이소가 5000원에 내놓은 '겨울 신상' - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tS21lbUMwOXg3MWZHVjB6WnlrZHBUVDhVM1pJNTNkYmlhemJkR2hoTUdjSDBhWGQtVHVtQ3l6WE5FNnYwMVk5VmxsUlJ5X2IyOE1XbjBn?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "투썸플레이스 스초생 한정 굿즈",
+   "name_zh": "Twosome Place聖誕節限定商品",
+   "brand": "Twosome Place",
+   "why_zh": "聖誕節限定商品品售，緊急提前出貨",
+   "category": "other",
+   "keyword": "투썸 스초생",
+   "news": [
+    {
+     "title": "[단독]'스초생 품절 대란'에 투썸, 긴급 공지…\"홀리데이 물량 조기 출고\" - 뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1taGtuQno0WFhTQktGMElzMk81VTN2Mk5nSndXLVRENXNrR3VNZGNUcUktbUh0NEhKajVNcktJNTNQQ1N0RU00QjhqUmF3bFo1anV6X2ZVNFBuWFUwYzh3?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "다이소 11월 품절 상품",
+   "name_zh": "Daiso 11月熱銷商品",
+   "brand": "Daiso",
+   "why_zh": "多款超低價商品造成全國品售，消費者必搶商品",
+   "category": "living",
+   "keyword": "다이소 품절",
+   "news": [
+    {
+     "title": "보이면 무조건 사세요! 11월 다이소 품절 대란템 6 - 하퍼스 바자 코리아",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03U1dRd25DSjB5ajQxRnZkUDNIRzBnWXQ2b3d4Nno0YXBGYl9BbXRjYkJQZzUwVjc0NVJ4V29mdUQ1SVVUdXJkX25sSXhQNFdZVTNpQXRrSHQ2dTQ?oc=5"
+    },
+    {
+     "title": "품절 대란까지… 다이소가 5000원에 내놓은 ‘이것’, 반응 심상치 않다 - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zdnpyWFZNSGFBTEtnTmozbzFtVTE4Z2JwaVdZU2htMUprU05xZUVMcVpDWDRfSTZSWlAyNEJHTUFMclA5dTN3LVVzVElrUF81N1RtOWFn?oc=5"
+    },
+    {
+     "title": "\"5만원짜리보다 낫다\"…다이소 또 '초대박' 터트렸다 [트렌드+] - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mZ254UTU4MFBBMUpiSkpEX1A4WXlkQlA5TEh2c1UweDN4alZrLVZMaVJzbzQtNDNhY0hCR2x6NkljNEJ4WkZvWXg4QkJLSlhfdkN5dVpzT0xhQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "플레이스테이션5",
+   "name_zh": "PlayStation 5",
+   "brand": "Sony",
+   "why_zh": "黑五未打折仍全國缺貨，各門市搶購一空",
+   "category": "tech",
+   "keyword": "플스5 품절",
+   "news": [
+    {
+     "title": "블프 할인 안 해도 \"매장마다 동났어요\"…플스5 '품절 대란' 터졌다 - 마켓인",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Cam05WEF5QTBkRk5uaVgtUjdpNEhqZER5emFfR0FSQWZWa1hwRkxvbF8ydlVLX3B3b0IyMkFfVG9id3BzNDhSdXd1WU1PejZRbk45N3dvakE1R01ZN2E1QWVwOGRTU0tVSDE5MGtPOXlWV3M?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "파리바게뜨 블랙초코 케이크",
+   "name_zh": "Paris Baguette黑巧克力蛋糕",
+   "brand": "Paris Baguette",
+   "why_zh": "SNS話題商品，美國進口黑巧克力蛋糕，新上市",
+   "category": "food",
+   "keyword": "파리바게뜨 블랙초코",
+   "news": [
+    {
+     "title": "파리바게뜨, SNS에서 화제된 ‘미국에서 온 블랙초코 케이크’ 출시 - 푸드투데이",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kd1JuUUJhdDlEWVpPNEUzVEU2bFN0ZzM4ak1rbXJGVEpkQkZvZU5RQVI5UGQ4Mk5JZlU5U1Z4MGhDbDJ1TnBYY2dMYWxjTEg4LVhhbU5rSk1pWHlRM2lFaWZUcTN0QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "파리바게뜨 베리밤 시리즈",
+   "name_zh": "Paris Baguette莓果晚宴系列",
+   "brand": "Paris Baguette",
+   "why_zh": "年末聖誕蛋糕戰6款新商品，預約搶購",
+   "category": "food",
+   "keyword": "파리바게뜨 베리밤",
+   "news": [
+    {
+     "title": "'연말 케이크 대전' 달아오른다…파리바게뜨, '베리밤' 6종으로 승부수 - 조세일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DVHp4OWlnbHFuNXc0bHYtZGI4OV9qM3RKbHc3ZFhkeU05TVN5OHoyWjBkM18tSGJwdV9LV213UC03Y0pwdVN4NC1rY2NCQVZWU0l2QVc4MjdjMU8wTDhiMUMxdWFTV2RacTJnQ3k5WQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "농심 삼계탕사발면",
+   "name_zh": "農心蔘雞湯碗麵",
+   "brand": "Nongshim",
+   "why_zh": "日本爆紅逆直購商品，正式推出袋裝版本國內販售",
+   "category": "food",
+   "keyword": "삼계탕사발면",
+   "news": [
+    {
+     "title": "농심, 일본서 역직구 열풍 일으킨 ‘삼계탕사발면’ 국내 정식 출시 - 인사이트코리아",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hdDR1M2JBUnNjeDllajJKWE5TSXVqdm44UFVXLUF3OXIzdHNYSzg4VGR5Y0lNR3g3R3doUUcyNmVpcEc0c0F2Z05zdGJvdzJRTFYzQ0ZBc2VBYmJveG9EQmRyczRMZHVZLTZFb3Jic1I3UVhKN1gw0gF3QVVfeXFMT2F0NHUzYkFSc2N4OWVqMkpYTlNJdWp2bjhQVVctQXc5cjN0c1hLODhUZHljSU1HeDdHd2hRRzI2ZWlwRzRzQXZnTnN0Ym93MlFMVjNDRkFzZUFiYm94b0RCZHJzNExkdVktNkVvcmJzUjdRWEo3WDA?oc=5"
+    },
     {
      "title": "농심, 일본 역직구 열풍 ‘삼계탕사발면’ 봉지면으로 재탄생 - 파이낸셜투데이",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYm5PQjhGN3ZLMFZHWndrV1dfWkJiVUxHUmZhYzVtaTgxM1lfVWpNV1c4eTY1Wmt6QzMxSndSMFo0ZkVvYkNCc1A3bVFiV2V4d0hNeHZVUElzS0ZITVE2N0thOHdDOUpRTEHSAW5BVV95cUxORkQxbEJ4NGx4WERCVnRxZmF1LWx0TV9OSFpkVGtKejAzRFlEZGpqem1vY0l4WEg3aW1JeWxQSmxhSmRCR0FjMmpvQ2ZhS1IzbjB2NERpem01ekp4T2w5eUNaakdvemZuT0I4TUZKUQ?oc=5"
@@ -64,152 +146,10 @@
    ]
   },
   {
-   "name_ko": "칸쵸호빵",
-   "name_zh": "Kancho奶油麵包",
-   "brand": "오리온",
-   "why_zh": "40年經典品牌推出新口味，社群話題商品",
-   "category": "food",
-   "keyword": "칸쵸호빵",
-   "news": [
-    {
-     "title": "‘칸쵸 호빵’부터 ‘불오징어집’까지…식품업계, 40년 장수 브랜드 변주 열풍 - 마이데일리",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xSFUzN1JLc2xKc0FpWUlPQjltc1g1SUxXamhtTWtLOWUwQTRna2J2Znlzdk9kaTl5dEk4bUtSaW5NSXVlUDNXaHIxcHYxREdsblJYZnRsSWMwYlNaT2hXSVRKRFcxZw?oc=5"
-    },
-    {
-     "title": "칸쵸호빵 파는곳 총정리｜편의점 재고조회·초코맛 판매처 - 판다랭크",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUTzUwMXhIZ0JOVWRsTWZZTm9mM3FsZDZJU2dlT2VBUnJWUnQzOEp2V0tfMjVWUl81aHFzemVBbHl3ZnZ1T2JF?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "파나소닉 UV 살균 침구청소기 MC-DC25W",
-   "name_zh": "松下 UV殺菌床褥清潔機",
-   "brand": "파나소닉",
-   "why_zh": "新款吸力提升31%，結合超音波與55度熱風技術",
-   "category": "living",
-   "keyword": "파나소닉 침구청소기",
-   "news": [
-    {
-     "title": "초음파에 55도 열풍까지 더했다…파나소닉 'MC-DC25W' UV 살균 침구청소기 공개 - CNET Korea",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tNW9iMmFPb3F0MHltanlhWDdudlpJYU01NnZDRTRZeDNIejMybWhNeXBGSHpBcG9adXJjeGwtbDVIM3RjWF9VbUd4MWl1WVRhWWhpSWtHWjdKZw?oc=5"
-    },
-    {
-     "title": "파나소닉, 흡입력 31% 높인 UV 살균 침구청소기 ‘MC-DC25W’ 출시 - 뉴스아이이에스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wdDVsNS1IVWdIQ0VSVURkY01iTEFQUl9wdjFyejBmTGRoNEhhRFRLVnFvenIycDdwWHcxdjE1RFNfQzEwUGd3YzFHaHgzcy14aU14NExPRUhXbU5jRU5zekFYVmtLTk4yalhOZlZIendhUdIBckFVX3lxTE9wdDVsNS1IVWdIQ0VSVURkY01iTEFQUl9wdjFyejBmTGRoNEhhRFRLVnFvenIycDdwWHcxdjE1RFNfQzEwUGd3YzFHaHgzcy14aU14NExPRUhXbU5jRU5zekFYVmtLTk4yalhOZlZIendhUQ?oc=5"
-    },
-    {
-     "title": "파나소닉코리아, 타격 2배·흡입력 31% 높인 침구청소기 출시 - 컨슈머타임스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zMUhPUkItT2VfNFlIcHg2S3dqblpBSllLc1FZQUJlbjJSSkZpb3FxeldiX2lBcEk5V3FrY09yVWlMLXBBY1YzaW5oeWRfSUxpbDlMa3ZxRkV0M1FuWkRwWk9rNGxZMkdMa0E?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "플레이스테이션5 (PS5)",
-   "name_zh": "PlayStation 5",
-   "brand": "소니",
-   "why_zh": "雙十一前夕出現品缺潮，全國門市搶購",
-   "category": "tech",
-   "keyword": "플스5 품절",
-   "news": [
-    {
-     "title": "블프 할인 안 해도 \"매장마다 동났어요\"…플스5 '품절 대란' 터졌다 - 이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2ZzYy0wNmFyeURGSGhxdmxhS3FteDlCZGZDN2JnaGNnQUpjcGFyYUVGR3R6TmdLNU1hclpVMTh2TWFGTlJDRlpRTWRzLUxNWUUwQnNzNHctYTR4NzBZcUN6OERvLXFvRWtSY3VaWlBtdlRUb3NfSm9FOEJSaW40Zw?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "다이소 겨울옷 (3000~5000원)",
-   "name_zh": "Daiso超低價冬衣",
-   "brand": "다이소",
-   "why_zh": "3000~5000元低價冬衣系列熱賣",
-   "category": "fashion",
-   "keyword": "다이소 겨울옷",
-   "news": [
-    {
-     "title": "품절 대란까지… 다이소가 5000원에 내놓은 ‘이것’, 반응 심상치 않다 - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zdnpyWFZNSGFBTEtnTmozbzFtVTE4Z2JwaVdZU2htMUprU05xZUVMcVpDWDRfSTZSWlAyNEJHTUFMclA5dTN3LVVzVElrUF81N1RtOWFn?oc=5"
-    },
-    {
-     "title": "품절 대란 조짐…다이소서 단돈 3000원으로 이목 끄는 '신선 아이템' - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02LVVsTW1Nb2ZjYmhOR0VXYnlxUjJUbGhfSUR4NEVHOGREZ0dZVWw2QUJkVGI0TFFZOHhCNnU3aU4tM01ncGlYTGZrWE9TQnRJbDViSGVn?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "크리스마스 케이크",
-   "name_zh": "聖誕節蛋糕",
-   "brand": "편의점/베이커리",
-   "why_zh": "聖誕節限定蛋糕預訂戰開打，提前售完",
-   "category": "food",
-   "keyword": "크리스마스 케이크",
-   "news": [
-    {
-     "title": "크리스마스 케이크 벌써 품절 대란…1만원대부터 최대 30% 할인까지 ‘예약 전쟁’ - 세계일보",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RS0ttb19TcWhKMjNVaTJPb1VGQTdXTWpBM2FKMFhpMUFQN3NFUnJ3VnpHTm5lRHRWa1RyTTBLeG5oanl5WnVmdDdTZnhGTkFUOEFIVWtIYjTSAVRBVV95cUxNTmsyVkxiLTV3VTJ5MkUzbTBqZVlkOWpfcGJ6NklDNlduU0d2aGxqYnpHeWZMdTR3SEloWjhidUF2OG1UaUFLWWtWYk1US1B0aVBNeDY?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "코스트코 제품 (개당 7천원)",
-   "name_zh": "Costco商品",
-   "brand": "코스트코",
-   "why_zh": "平價商品引發搶購品缺潮",
-   "category": "food",
-   "keyword": "코스트코 품절",
-   "news": [
-    {
-     "title": "\"코스트코 제대로 일냈다..\" 개당 7천원인데도 품절대란 일어난 '이 제품' - 애니멀플래닛",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yMGQ4RnlPUFZyNlVpSXN0bndRWE5NRHE2X0JRbkpIVE1YaFFTRTlpOEFRc2lSTk1SeFhXeldxay1teHdpSnNQM0FvZzcwcFpGbTZGTVBIX3oxM2NHa0ZF?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "에딧비 X 크리에이터 베일온 스킨 핏 선 앰플 비비 크림",
-   "name_zh": "EditB X創作者聯名BB霜",
-   "brand": "에딧비",
-   "why_zh": "與知名創作者聯名推出新品",
-   "category": "beauty",
-   "keyword": "베일온 비비크림",
-   "news": [
-    {
-     "title": "[에딧비 X 크리에이터 공동개발] 베일온 스킨 핏 선 앰플 비비 크림 30 ml - 판다랭크",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5OY0w0WC1MazhNOVdFalY1akpRSXprdFl3QjN1YTdMamhfZVpaRFR4R0VVa3h1bGZ3QTU1aGhOOUlaZTRYeU40?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "윈터 립글로스 (로즈 코코아향)",
-   "name_zh": "冬季唇釉（玫瑰可可香）",
-   "brand": "미상",
-   "why_zh": "冬季新色唇釉即將售完，特殊香氣成亮點",
-   "category": "beauty",
-   "keyword": "윈터 립글로스",
-   "news": [
-    {
-     "title": "윈터 립글로스 품절 대란 예고된 로즈 코코아 향기의 반전 매력 - 블로그차트",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOTlCTTl2eXFMRS1KS0dxYV9tY0VlYkZUTERmT2k3bVNuTmZaQUk4SkNvSDBzUmlyRUNiVUExWl84SEd6YWFTRDNyTU1WbHFIOTdSRjBZdTZEelI0LVlGM2taYXNMLXdpMzE4UER0aXQ4UThFWGEyX1RncFBKNHd1ZjZUNU40RGpqLWRNalZpMXRYRVU?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "이마트24 퓨전 떡 3종",
-   "name_zh": "emart24融合年糕3款",
-   "brand": "이마트24",
-   "why_zh": "便利商店推出創意融合年糕新品",
-   "category": "food",
-   "keyword": "이마트 퓨전떡",
-   "news": [
-    {
-     "title": "\"피자설기·과일모찌 편의점에서\"…이마트24, 퓨전 떡 3종 출시 - 머니투데이 - 머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GVWtiXzRqMENXRXcwWmF5aTlDaE8zdDd4TkFhNTUzRm1VeWMxZTVEMndwdzVaWTUydEhxRU5iNFAwa052bm1mT2tHX3RVRjl5QTVfaVpXZkFBSldyZ2VhSFJKejhkeWpPVkHSAW9BVV95cUxNcjlJU3JVTDVHcUpGWXY3YklXSmpLLVVWWXB5NXJVOE1RNTRBZmFnSFNpRTBleVM5NFlPbEhZZ0o3QW9STXBnc0dnUFM2VjMyMjRENzNkdExSUG9GdTJhMWRPakxQQVotWW1EUmFkVE0?oc=5"
-    }
-   ]
-  },
-  {
    "name_ko": "트레이더 조스 토트백",
    "name_zh": "Trader Joe's托特包",
-   "brand": "트레이더 조스",
-   "why_zh": "平價購物袋引海外消費者通宵排隊搶購",
+   "brand": "Trader Joe's",
+   "why_zh": "美國2.99美元托特包爆紅，消費者半夜排隊購買",
    "category": "fashion",
    "keyword": "트레이더조스 토트백",
    "news": [
@@ -224,10 +164,52 @@
    ]
   },
   {
-   "name_ko": "닥터유 에너지바",
-   "name_zh": "Doctor-U能量棒",
-   "brand": "오리온",
-   "why_zh": "跑步風潮帶動販售，運動營養食品人氣商品",
+   "name_ko": "윈터 립글로스 로즈코코아",
+   "name_zh": "冬季唇釉玫瑰可可香",
+   "brand": "未指定",
+   "why_zh": "冬季新品唇釉玫瑰可可香氣反轉魅力，預期品售",
+   "category": "beauty",
+   "keyword": "윈터 립글로스",
+   "news": [
+    {
+     "title": "윈터 립글로스 품절 대란 예고된 로즈 코코아 향기의 반전 매력 - 블로그차트",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOTlCTTl2eXFMRS1KS0dxYV9tY0VlYkZUTERmT2k3bVNuTmZaQUk4SkNvSDBzUmlyRUNiVUExWl84SEd6YWFTRDNyTU1WbHFIOTdSRjBZdTZEelI0LVlGM2taYXNMLXdpMzE4UER0aXQ4UThFWGEyX1RncFBKNHd1ZjZUNU40RGpqLWRNalZpMXRYRVU?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "코스트코 제품 (개당 7천원)",
+   "name_zh": "Costco商品(每個7千韓元)",
+   "brand": "Costco",
+   "why_zh": "超低價商品導致品售大亂，各門市缺貨",
+   "category": "food",
+   "keyword": "코스트코 품절",
+   "news": [
+    {
+     "title": "\"코스트코 제대로 일냈다..\" 개당 7천원인데도 품절대란 일어난 '이 제품' - www.animalplanet.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uTDAxM1F5cXJOU2V4MVR5cUlwMS1iVFVZMzdsTGNwWkl0cUVDMWlzSG5COF9kb0lKeUxHZENlRlNGWEZTREg2T1kwdGxMaXgzeDRyWVZZSFl4dGowenZnbW53?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "파나소닉 UV살균 침구청소기 MC-DC25W",
+   "name_zh": "Panasonic UV殺菌床鋪吸塵器 MC-DC25W",
+   "brand": "Panasonic",
+   "why_zh": "新款超聲波加55度熱風功能，居家清潔新品",
+   "category": "living",
+   "keyword": "파나소닉 침구청소기",
+   "news": [
+    {
+     "title": "초음파에 55도 열풍까지 더했다…파나소닉 'MC-DC25W' UV 살균 침구청소기 공개 - CNET Korea",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tNW9iMmFPb3F0MHltanlhWDdudlpJYU01NnZDRTRZeDNIejMybWhNeXBGSHpBcG9adXJjeGwtbDVIM3RjWF9VbUd4MWl1WVRhWWhpSWtHWjdKZw?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "오리온 닥터유 에너지바",
+   "name_zh": "Orion Dr.You能量棒",
+   "brand": "Orion",
+   "why_zh": "跑步風潮下推出的新款能量棒，健身族群熱銷",
    "category": "food",
    "keyword": "닥터유 에너지바",
    "news": [
@@ -238,16 +220,34 @@
    ]
   },
   {
-   "name_ko": "피지 모락셀라 화이트머스크향 신제품",
-   "name_zh": "Febreze空氣芳香白麝香新品",
-   "brand": "피지",
-   "why_zh": "新香氛香水系列推出",
-   "category": "living",
-   "keyword": "피지 화이트머스크",
+   "name_ko": "블라누스 화장품",
+   "name_zh": "Blanus化妝品",
+   "brand": "Blanus",
+   "why_zh": "上市3個月內入駐Olive Young，參加11月底折扣活動",
+   "category": "beauty",
+   "keyword": "블라누스",
    "news": [
     {
-     "title": "‘피지 모락셀라’ 화이트머스크향 신제품 2종 출시 - 경인뷰",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVjB0Q2l4YU1FMkFQQ2FESngzR2V1V3cwSkhOQmhwa29KMm9CZXR6TTBwRk85RjdUZjFwc0tyd1lnc3FEcTh2bE10Q2FpcHhyNWp2THFkUlgxM0lVcXZV?oc=5"
+     "title": "블라누스, 론칭 3개월 만에 올리브영 입점…‘올영세일’ 참여 - 패션비즈",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lcTItclN1a3VxZ3hGMFZnZmdwRUZ4eDdrbUtUTmpSckswOFc2dXhEVnM5bVZLcDZ6TkdmYTA3R2RsVm9raVFTZ1gwSG53bG9E?oc=5"
+    },
+    {
+     "title": "블라누스, 올리브영 입점···11월 29일부터 ‘올영세일’ 참여 - 이넷뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12NTNDVEpKQlNnaVJrb0lpRkJ5U3Y0ZS1iMGdWTnVDWGtkalNDUXg5Mk9rYlVGZmhpaThfenAxUU1zUndOQUFsVWhpaEZiUXJtUlZTZWRmdjRubGNVM3AwWlBnbUR2UTVPdG1iTHhfdlrSAXBBVV95cUxNdjUzQ1RKSkJTZ2lSa29JaUZCeVN2NGUtYjBnVk51Q1hrZGpTQ1F4OTJPa2JVRmZoaWk4X3pwMVFNc1J3TkFBbFVoaWhGYlFybVJWU2VkZnY0bmxjVTNwMFpQZ21EdlE1T3RtYkx4X3Za?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "롯데리아 무신사 협업버거",
+   "name_zh": "樂天利亞與Musinsa聯名漢堡",
+   "brand": "Lotteria x Musinsa",
+   "why_zh": "特色聯名漢堡，球鞋盒包裝與青夾克包裝設計",
+   "category": "food",
+   "keyword": "롯데리아 무신사",
+   "news": [
+    {
+     "title": "신발 상자 패키지에 청자켓 포장지…롯데리아·무신사 이색 협업 버거 - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVVzNsdzczWDZwR1o4cGxDWjI3eTNGbnN3bjc1NnJ3WkpGSHgzQ0JCWVdYTEpqWV8tVG1WaERqU3ZHQlpuMjhyalhnN0o3d1haNV9tcy13?oc=5"
     }
    ]
   }
