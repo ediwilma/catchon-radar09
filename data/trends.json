@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-06T13:24:08.377150+00:00",
+ "updated": "2026-12-07T15:09:57.954560+00:00",
  "items": [
   {
-   "name_ko": "스타벅스 프리퀀시·헬로키티 리유저블 컵",
-   "name_zh": "星巴克 Frecency·Hello Kitty 重複使用杯",
+   "name_ko": "다이소 어드벤트 캘린더",
+   "name_zh": "大創日曆",
+   "brand": "Daiso",
+   "why_zh": "3000元商品全國缺貨，消費者搶購一空",
+   "category": "living",
+   "keyword": "다이소 어드벤트",
+   "news": [
+    {
+     "title": "'사주 보고 더 불안했는데 잘됐다'…순식간에 '품절 대란' - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BdEYzQno0bnpuaXlSREdwQ2l6Uzh6S3ZYNW9rMktQQU5XbTdfbUFIdTFaNkhSMFpXb25ySkoxazJhVjZJZGhOdmJJMExJdWg2YU9lcksxNDE2Zw?oc=5"
+    },
+    {
+     "title": "\"3000원 맞아?\"…다이소서 품절대란 난 크리스마스템[득템기] - 이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUpxeVFvb3BHU3ljS2xJaW1OS092S0dRX0V2RjFhbU43QV92ZFl5TUVmcHNsYmQzU3hERy1fQl8zLWNpZEkzN1NMUVRzYUFjWTFfTklCYjFLWTVkZTNqZXVVVzB6YjJVdFdWOHZXRG5vendWaUlwa1pUZTFiVVozOA?oc=5"
+    },
+    {
+     "title": "이 '빨간 집' 뭐길래…3000원 다이소 품절 대란 또 터졌다 \"수십만원 명품 안부러워\" - 아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uc3BRM3V1aFhMYjd0cTVCTnVidkdwNHpRZHJDb1p3UlpIODhBZnl1T25BMkdhOHJHdnhrT0tIc0gyTDhwMFB5ejVtMk1sSVFSUTNJY2lpM1BtUHlvbTh4Mg?oc=5"
+    },
+    {
+     "title": "올해 다이소 품절 대란 일으킨 ‘그 상품’ 뭐길래? - 이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtRVoyQ09ES1RGN3NiQV8tem5NUXlGcVBQcDQ3MGw3VGV4b0oxQWhoNUxlSWYwa200NUFwUF9jNmZQRHlkZFRLMUdYb1NPdHhEakJjVXVUZWczbVNSanZlQUlEOTNrVDFFckZfcmI3c2XSAXRBVV95cUxOUzFwVW5RMkt1a2xWdEd1Q0FTa011NHN0Y0xfNnZJTHpXMEtxNkdzX3VlMXpQMThSSktBS2V3NFg1QjhROVFZV2QweHd6SmdENDJJanh5N3hhS002TFEtcEFfQ3pxaTRlQjgyS3FrS0NjLWhvcA?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "스타벅스 헬로키티 리유저블컵",
+   "name_zh": "星巴克Hello Kitty環保杯",
    "brand": "Starbucks",
-   "why_zh": "新款聯名杯推出，凌晨3點開始排隊，全國缺貨，代購代跑現象層出不窮",
-   "category": "other",
-   "keyword": "스타벅스 헬로키티 컵",
+   "why_zh": "新款絕版造型杯引發排隊熱潮，出現代購代排現象",
+   "category": "living",
+   "keyword": "스벅 키티컵",
    "news": [
     {
      "title": "새벽 3시부터 줄섰다…스타벅스 곰돌이 컵, 올해도 품절 대란 - 지디넷코리아",
@@ -18,26 +44,30 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ2Roa1ZYbmtuREcxdEc0LVRveHRvNTRTSEg2WkxBenVIenhrYWR6MXY0cFN2OWVkSTVRYkxnWFYyX1dHb1E5cWF1Q0xJekdmaTM2UzI1cUN1Uzhra3M0NmI1UDUwMnM?oc=5"
     },
     {
-     "title": "프리퀀시·헬로키티에 다시 줄 섰다…스타벅스 결제액 연중 최대 - 연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OWE1oWFo3WXJzM29sY0NocnMxQ29QQThFRVc0U0k3emtDZ1RweWtGelNkc0VMa3pLQW10SEJZT1pSY0MycEZkYVFuY01TQ2c3Zy0xRlprS1ZVN2t5ZU54YkZTVHFnVHM?oc=5"
-    },
-    {
      "title": "“대신 줄 서주세요”…스타벅스 ‘키티컵’에 대리구매 알바 등장 - 이데일리",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2w0WHRFbTJnTUIyZ1IzWHhIVzM0NUxOZkx3UVJMRkI2cW1HYk9ZcERCcFhMd0xKNWduNUZRTDVUNHYtcjlwcTNGdlpuUDFhUEUwc2dsS0hvUTlsN2duVVNRZGtmYmMtNm9NUmQ2QUtaV2ZGbDVJQlo2TUl2ZGpldA?oc=5"
+    },
+    {
+     "title": "스타벅스 오랜만에 완판행렬…헬로키티 리유저블 대란 - 콕스뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01alIzVkRxOS0yVWlYaTktcTV5MjZrOEkzUldUQ0tRMms2ajN0d1JNc09nZkxrT3d4Mm9HdUM1NWpGUThkaVNGS0JEZnJBNXdjV19raFptZWJqRmRMNnFqdHlITEl6NFFES3c?oc=5"
     }
    ]
   },
   {
    "name_ko": "다이소 5000원 패딩 조끼",
-   "name_zh": "大創 5000韓元羽絨背心",
+   "name_zh": "大創5000元羽絨背心",
    "brand": "Daiso",
-   "why_zh": "超低價格質感出眾，6天內完售，全網熱議品質破盤價",
+   "why_zh": "超低價質感羽絨背心6天完售160萬件，引發話題",
    "category": "fashion",
-   "keyword": "다이소 5000원 패딩",
+   "keyword": "다이클로",
    "news": [
     {
-     "title": "\"패딩이 단돈 5000원?\" 다이소 겨울옷 품절 대란…매장별 재고 확인 방법은? - 나남뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EZ0NlSEtsQ3cxZEJnNjNPalc5ME5uZ1RldVo4R19yRUNZRV9yeHFkS2FOaDAxR2hQYUZTWFYyeVhDanE5RDN3SGhqOTdjODRGYjEwS0RMS3RNSDN3UFdWLTI0eU1ITUhyN3pTeg?oc=5"
+     "title": "이 '빨간 집' 뭐길래…3000원 다이소 품절 대란 또 터졌다 \"수십만원 명품 안부러워\" - 아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uc3BRM3V1aFhMYjd0cTVCTnVidkdwNHpRZHJDb1p3UlpIODhBZnl1T25BMkdhOHJHdnhrT0tIc0gyTDhwMFB5ejVtMk1sSVFSUTNJY2lpM1BtUHlvbTh4Mg?oc=5"
+    },
+    {
+     "title": "'다이클로' 돌풍에 깨진 명품 패딩 공식…셀럽 완판 행진 속 '숨은 스펙' 주의보 - 더쎈뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jRDU2RE5tQWxFUmZZTHc5aC1EUEhOTnZnYVltTzZBbnBGeW9Rank5cEJVaGhnWGZGZkwyR0Z3clJ4bnJ3NG01OWY3TjdYS0QyX2ZiUnNHZ0lHalQwRGo4aXBCMEU1dGQw?oc=5"
     },
     {
      "title": "“이젠 다이클로다” 5000원짜리 패딩 조끼 전 사이즈 품절…다이소 또 일냈다 - 서울경제",
@@ -46,64 +76,34 @@
     {
      "title": "다이소, 5000원 조끼 6일 만에 완판…신상품 '팬덤 마케팅' 커진다 - 뉴스웍스",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOS0yWGQwSG9OU3RaRXQ5OGNNdW9JaU9MYmgtQ1JiTEZqMFhYUHF0VTZ1MHB1eVB5aDYwN242aTFHejlwRi03SEt4WTQxb1VpU0Q2RVJ4Vkd1TG1fU0VjTkNibjFyTVhPLXpyakZjNNIBc0FVX3lxTE1xTDZBLWlxRDdXWTFXOUxwRjdYNWZtX1daT1YwVjZUWHJIanY1TW9Vd0RLczFmWkZGekxOYm8wRmlEY0VkdFgxUmdXTzVGTnV2SlFjLTRXMWNDbVV6ellfYWdYV2pKWFpfTV83MllobVRXaTA?oc=5"
-    },
-    {
-     "title": "다이소發, 초가성비 '다이클로' - 데일리메이커",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84bTJublcwaGNDQ2VKSC1rNTduQWlXUlFuTFYtRmRfSU45c1hBTWxOU1JCVlNicWE0WWwxaDVhT0pReHMzTlNIS1hBOFMyMk9MNUtPYzl5MnptYUhCNWplSnZrMmRRdw?oc=5"
     }
    ]
   },
   {
-   "name_ko": "다이소 3000원 어드벤트 캘린더",
-   "name_zh": "大創 3000韓元降臨節日曆",
-   "brand": "Daiso",
-   "why_zh": "聖誕節期間推出，全國便利商店缺貨，3000元高CP值大受歡迎",
-   "category": "living",
-   "keyword": "다이소 어드벤트 캘린더",
-   "news": [
-    {
-     "title": "\"3000원 맞아?\"…다이소서 품절대란 난 크리스마스템[득템기] - 이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUpxeVFvb3BHU3ljS2xJaW1OS092S0dRX0V2RjFhbU43QV92ZFl5TUVmcHNsYmQzU3hERy1fQl8zLWNpZEkzN1NMUVRzYUFjWTFfTklCYjFLWTVkZTNqZXVVVzB6YjJVdFdWOHZXRG5vendWaUlwa1pUZTFiVVozOA?oc=5"
-    },
-    {
-     "title": "이 '빨간 집' 뭐길래…3000원 다이소 품절 대란 또 터졌다 \"수십만원 명품 안부러워\" - 아시아경제",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNai0zajBGWU1UejM3MDhUdG1VQzlKT2dRSTVBY1RoVFBmN09XbE4wZ09LV2lsSHgtWGMwZURxeDVRUV9ZVlFyaU9vWk9XbnlZeUc0SEo3TzZmb3gzdFNLQ0M4Y1IyUjM2T3RYZnRUb2l6Yl9WU0FsWF9BSlhVeHVOY0RB?oc=5"
-    },
-    {
-     "title": "다이소 어드벤트 캘린더 품절대란, 5000원짜리 왜 벌써 동났나 확인하세요 > 뉴스 - 진해신문",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBueFpGNF9DN3FmTmw1Nmxld3VtN29YVzZvampWRjhIT0N6UENVbkY5S0oxSG1WbzVORmtsaXRxSDFHVEhYUTQ2dER6UUxEMzZWTmxBWEhkUGl0WFhFWHpHYW5Xc2V2Nm9LQ3QwQUJ3U1prc3VtR3VGYVFMYXo?oc=5"
-    },
-    {
-     "title": "다이소 3000원 어드벤트 캘린더, 품절 대란 > 뉴스 - 진해신문",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wam1lZnFKQlJtdG1JWVlJaUFEUFNtMjNsVnZXVy1Yc3RwYUdMTEJ4SWZhLVk3c1Q5cHlSeTV4MHdSWlNia1VRVHJZMGpGY0VPbXNrNHExNlVhLUxBd0NVYWFGelNaaGhCRlBmVXhTR1NxNmZrbjdQS1FhQnc?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "투썸플레이스 스초생 콜드브루",
-   "name_zh": "Two Some's Place 初生冷萃咖啡",
-   "brand": "Two Some's Place",
-   "why_zh": "開售瞬間品售罄，繁忙季節緊急提前出貨應對缺貨潮",
+   "name_ko": "GS25 한정선 찹쌀떡 피스타치오",
+   "name_zh": "GS25限定糯米糕開心果味",
+   "brand": "GS25",
+   "why_zh": "便利商店新品上市，累積銷售70萬個掀起熱潮",
    "category": "food",
-   "keyword": "투썸 스초생 품절",
+   "keyword": "찹쌀떡",
    "news": [
     {
-     "title": "'사주 보고 더 불안했는데 잘됐다'…순식간에 '품절 대란' - 한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BdEYzQno0bnpuaXlSREdwQ2l6Uzh6S3ZYNW9rMktQQU5XbTdfbUFIdTFaNkhSMFpXb25ySkoxazJhVjZJZGhOdmJJMExJdWg2YU9lcksxNDE2Zw?oc=5"
+     "title": "GS25, '한정선 찹쌀떡' 2탄 피스타치오 출시...누적 70만개 '떡지순례' 열풍 - https://www.trend-korea.co.kr/",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUMzR5b3Q1bmJBVFNNcTdWRUdWTFVzaG01QU1NUjVHNk1jaVp0YXlUYWdXWW8zSDd4TEExQ3JCZmJBdEdTX2JLWjNHU3gyOTQ0Y1FQTzBaTkhFd1UwT2Rydm5URWROUVRHcjdTMUZtTQ?oc=5"
     },
     {
-     "title": "[단독]'스초생 품절 대란'에 투썸, 긴급 공지…\"홀리데이 물량 조기 출고\" - 뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1taGtuQno0WFhTQktGMElzMk81VTN2Mk5nSndXLVRENXNrR3VNZGNUcUktbUh0NEhKajVNcktJNTNQQ1N0RU00QjhqUmF3bFo1anV6X2ZVNFBuWFUwYzh3?oc=5"
+     "title": "'궁금한이야기Y' 겹겹이 찹쌀떡 원조 공방, 전국 카페 50여 곳 법적 분쟁 - 싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kaVBkY21jREZGcnpoQlUtbDdPLVBGQUxzOE9Fa2pBTWxFS2RXWUZ3MFhqQWxCcUh3QXpzM3dqSGRFUmlycjB6Skl5eUpYeFl6dTdfR2w5b0VwUTcycUFNSmhKZFJ6Zw?oc=5"
     }
    ]
   },
   {
    "name_ko": "머랭롤",
-   "name_zh": "蛋白霜捲",
-   "brand": "便利商店/麵包店",
-   "why_zh": "新興甜點風潮接力兩倍巧克力，百貨公司開門跑、便利商店火爆，成為連鎖品牌搶佔商品",
+   "name_zh": "蛋白霜捲餅",
+   "brand": "Various",
+   "why_zh": "新興甜點掀起排隊風潮，白貨、便利商店全力搶進",
    "category": "food",
-   "keyword": "머랭롤 품절",
+   "keyword": "머랭롤",
    "news": [
     {
      "title": "백화점 오픈런에 편의점까지…차세대 디저트 '머랭롤' 열풍 - Dosya Haber",
@@ -124,12 +124,44 @@
    ]
   },
   {
-   "name_ko": "농심 삼계탕사발면",
-   "name_zh": "農心 蔘雞湯碗麵",
-   "brand": "Nongshim",
-   "why_zh": "日本逆直購爆紅產品，正式國內推出봉지面版本，業界跟風傳統K食材",
+   "name_ko": "투썸 스초생 (草莓초콜릿)",
+   "name_zh": "Twosome草莓巧克力新品",
+   "brand": "Twosome Place",
+   "why_zh": "人氣新品缺貨，品牌緊急提前出貨應對",
    "category": "food",
-   "keyword": "농심 삼계탕라면",
+   "keyword": "투썸 스초생",
+   "news": [
+    {
+     "title": "[단독]'스초생 품절 대란'에 투썸, 긴급 공지…\"홀리데이 물량 조기 출고\" - 뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1taGtuQno0WFhTQktGMElzMk81VTN2Mk5nSndXLVRENXNrR3VNZGNUcUktbUh0NEhKajVNcktJNTNQQ1N0RU00QjhqUmF3bFo1anV6X2ZVNFBuWFUwYzh3?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "맥도날드 치이카와 해피밀 토이",
+   "name_zh": "麥當勞Chiikaawa開心樂園餐玩具",
+   "brand": "McDonald's",
+   "why_zh": "角色聯名玩具引發收集熱潮，出現缺貨狀況",
+   "category": "kids",
+   "keyword": "치이카와",
+   "news": [
+    {
+     "title": "맥도날드 치이카와 해피밀 품절 대란…음식 낭비 막을까 - 동행일보",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kRTJ4TXlGb2xkS1BWbEE0cEh6NTBkZ3ZsUUhxYmxCU0MwVHB6MUlqNG5GUmpObmdqX3VIbGt1UXpXX05IUHdHRkYwSm5tSXloNDNBSnZvS3VETlZYUXJoNTdqSy02RXV4?oc=5"
+    },
+    {
+     "title": "맥도날드X치이카와 한국 출시일 - 판다랭크",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UdW5NSXFmak5oT24zRE42RVc5dzl4c0ZwZ2Exc0JfdlV1SU1hOVN3WGp1dkt6c2JoZ3ZwTkpaZFJ1bzcybFhJ?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "농심 삼계탕라면",
+   "name_zh": "農心蔘雞湯碗麵/袋麵",
+   "brand": "Nongshim",
+   "why_zh": "日本爆紅逆直購商品引進韓國，2週售15萬包",
+   "category": "food",
+   "keyword": "삼계탕라면",
    "news": [
     {
      "title": "농심, 일본서 역직구 열풍 일으킨 ‘삼계탕사발면’ 국내 정식 출시 - 인사이트코리아",
@@ -144,18 +176,32 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95eFFweDNKUnpjQTFrU0NQdlRiQXV4ZHMxZllPR095YXBaRmpVckhwYVNnak5hVkdybGVmNG1BbWRJemVDOXlocE1sb2RXRTAta3NoWlFwNi0waWVIZ1JzbEMxcnRKOXllS3dqNQ?oc=5"
     },
     {
-     "title": "콘칲엔 김장김치, 라면엔 삼계탕…식품업계 ‘K전통’ 입힌다 - 서울경제TV",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xZFZVRDFjT0JMdThZc2NlY1NPOE9aM1ZLWHBwenhhOG9fanptbklTUldzbFYwb3pIazZnZGZLYTZQMDJseXhTUkNnZExsOGY5ZHcxM0k0cnplMFhGU2U0VHRyZ0w?oc=5"
+     "title": "입소문 나더니 터졌다…출시 2주 만에 15만개 팔려 난리났다는 '한국 라면' - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EWHp2S2tNa2hiZTJnT2Q2dGVMV2xhZ3JPeE5hRkplR2thVDRhR3pHN2drU0tvd2hrYjl4QXZCa2xkOHhSaFRSODM4REZmWXBoQzZuLXJ3?oc=5"
     }
    ]
   },
   {
-   "name_ko": "LG 초저가 가전",
-   "name_zh": "LG 超低價家電",
+   "name_ko": "다이소 5000원 달력",
+   "name_zh": "大創5000元年度日曆",
+   "brand": "Daiso",
+   "why_zh": "高質感設計的超低價日曆未開封即缺貨",
+   "category": "living",
+   "keyword": "다이소 달력",
+   "news": [
+    {
+     "title": "빈 상자인데 벌써 동났다…다이소 ‘5000원 달력’ 난리 난 이유 - 세계일보",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OOW5NU0xoV0hGUjFVVXVlRGg1bzJUbmhEaWRkWE14M3h3eVBUQ0tmc21kdkVSa0ViNmJzRktjR0lLUndUb3FjR0szdFBWd3ZDYnpOZEFrcGrSAVRBVV95cUxQME9Hd0QzZzRUblhKclBVZTZmdFF2eHBXVU5sdVlkUjZPdVZXdzBBZlpBVXo1MFpMT2k1ZnVTU3p6aWdvTXZXcURnZjBWSlZXdUd0RDE?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "LG 7만원대 가전",
+   "name_zh": "LG 7萬元家電產品",
    "brand": "LG",
-   "why_zh": "7萬韓元超低價格在社群引發熱議，口碑傳播銷售爆發",
+   "why_zh": "高CP值新家電透過口碑傳播，銷售爆發",
    "category": "tech",
-   "keyword": "LG 7만원 가전",
+   "keyword": "LG 가전",
    "news": [
     {
      "title": "이게 7만원이라고?…입소문 타고 인기 폭발한 'LG 가전' - 한국경제",
@@ -164,48 +210,48 @@
    ]
   },
   {
-   "name_ko": "엄지원 와인 '엄메이징'",
-   "name_zh": "嚴正花葡萄酒 'Um-amazing'",
-   "brand": "엄정화",
-   "why_zh": "明星推出的葡萄酒2種初期庫存提前售完",
-   "category": "food",
-   "keyword": "엄지원 와인 엄메이징",
-   "news": [
-    {
-     "title": "엄정화 와인 '엄메이징' 2종 초도물량 조기 완판 - 컨슈머치",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMUNsUHJQaEg5cTVrZjZKWTRJUUhiUi1wWXNTUXBMclE4czhVZmdkUS16M0EwZm4zWVdPT281SDRqREpkOGdjaEd2aWhCS2dJZ3Bod283S2JhZmVNZ2J0UFhKWVE4V0FkLUdF?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "카리나 산타 의상",
-   "name_zh": "卡琳娜聖誕服裝",
-   "brand": "未知品牌",
-   "why_zh": "12月推出引發熱議，實為越南製商品，引發性商品化爭議",
+   "name_ko": "카리나 산타복",
+   "name_zh": "Karina聖誕服",
+   "brand": "Various",
+   "why_zh": "明星同款聖誕服裝掀起購買熱潮，17萬元預售開啟",
    "category": "fashion",
    "keyword": "카리나 산타복",
    "news": [
     {
      "title": "명품 아냐? 카리나 산타복, 12월 뒤집고 또 터졌다..알고보니 베트남産 '깜짝' [Oh!쎈 이슈] - OSEN",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PelczbUxkVDBCOUZCNF92T3hTTWJsbjlhUHpuUncxcUlVNUk3TjA5bW9HRGFRSm4wQkllSjMtN1U2dy05cmxKaEJ1QmxMTkI1SHdR?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9talV0d3k4dXd3V2tnR3huRW1fUzFYODZEc2MyRzY0LUJZaDNBcDRYMkJEbGY0bU52QkxpRVAyZ2hMeHhsQmVJSjZoTWp6M1gwdFpDcQ?oc=5"
+    },
+    {
+     "title": "카리나 '전설의 산타복', 결국 예약 판매 돌입…가격은 단돈 17만원대 - 스포츠조선",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWNVSmlQcjFEdUR6VmlOcjd2YnVKclNvbDBYOF9vbklEeHktdHRWMzhGQUhkeDIxSmo1SzgyNnBjeEVPLXlhVUVuTl9GVm9fOHp0ZVRFNEVBNnlUUVV0VHBXdnQ2Z2s3TmVRLXFwa1BMa3R1WGxod1BJQ2F2eExSSTc1Q1U?oc=5"
     },
     {
      "title": "명품 아냐? 카리나 산타복, 12월 뒤집고 또 터졌다..알고보니 베트남産 '깜짝' [Oh!쎈 이슈] - 조선일보",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmRpMzJ3T1lRdW1hNnkyQ2kyRm9kakNzYThRZW9naGNOY0lpMVk3OUQzUGRrd3BIdEVRNW5HV2hLNGlHNU9WeXd5T3ZYXzJKQWlxcjc2SnFqdzA3X0U3UmVEUkh1eTNLa3Eydkg3c0hJblVPYTdHWi00WG02ZWM2cHZnUFlzdmN1Wmc?oc=5"
-    },
+    }
+   ]
+  },
+  {
+   "name_ko": "은행 달력",
+   "name_zh": "銀行限定年度日曆",
+   "brand": "Various Banks",
+   "why_zh": "傳聞擺放能招財致富，600萬份印刷仍供不應求",
+   "category": "living",
+   "keyword": "은행 달력",
+   "news": [
     {
-     "title": "카리나 산타 의상 갑론을박…성상품화 지적에 광고제품 불매 목소리까지 - 뉴스워커",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50VW5wbk81b3Jndzlsb0h1VnFhVXZQS0czSlhtZTV2NTk0N2VVcEJmZmZPcmJTWTMyd1ptT2dYRlJWSkRoNWI3X1RtdGgzZmNJbGZaSnNiVUI2aTZaajFKLXZwNHZMcmlpMDl6Y3FBTEPSAXRBVV95cUxQQzhCYmpBNE5NRWVlcFdZeGJZMWNtTFF6THZOZEZMVWZiWE9sckVMelJEWGdEMEV3bjR4X2xpY2pJdFBxSEphWTdTREVsZ0tzYzEyUFRBalRkMEtzcFFjall6ZlplZGpVcXE3RV9Hd3FkellwVA?oc=5"
+     "title": "“집에 두면 부자 된다, 웃돈 거래도”…은행 달력 606만부 찍고도 품귀, 왜? - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8wblE5eGI1VU5MZFZsM3pFQjZrZmE4NDNjR2J2SGFpV2lqOHhwVENhVjRKdTJCLU9kcWE2OWFxQUV4dEpGeGc?oc=5"
     }
    ]
   },
   {
    "name_ko": "트레이더조 미니백",
-   "name_zh": "Trader Joe's 迷你包",
+   "name_zh": "Trader Joe's迷你購物袋",
    "brand": "Trader Joe's",
-   "why_zh": "新設計款推出2日後上市，消費者評價兩極",
+   "why_zh": "新設計上市2日搶售，消費者評價兩極",
    "category": "fashion",
-   "keyword": "트레이더조 미니백",
+   "keyword": "트레이더조",
    "news": [
     {
      "title": "트레이더조 미니백 2일 출시…새 디자인에 소비자 혹평 - 미주중앙일보",
@@ -214,58 +260,12 @@
    ]
   },
   {
-   "name_ko": "리센느 원이 도시락",
-   "name_zh": "Lisense Won E 便當",
-   "brand": "Lisense/마이스타",
-   "why_zh": "便利商店新推商品100萬個大賣，業界爆紅便當新選手",
-   "category": "food",
-   "keyword": "리센느 원이 도시락",
-   "news": [
-    {
-     "title": "편의점 들어온 마이스타…'리센느' 원이 도시락은 100만개 대박 났다 - 머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wN2dPb2tyV3ZlZUVpaXBKemItZTFKUllSX3FnQUFDT1VFWEFDZWRZUHdoUGJ4c1lOSm9keFpRV2hrQkVsS1FHdElhZm1ia1BDMzA0c1JYN0s5UWZFcnp2Xy15THJ4Y3pmR0HSAW9BVV95cUxNSEMtWm9sWE00eEJVR2dZaXRHSFUzMlR0TnVyeFllM01tSjctejkzeEZlRnBUbVVGQVdZSGlmbksxckJLemg5RDYtTFg0ZDByT0ppUWhLcDUwT1NjeDJnTzdCNTlLczFBeFVZeXJkcTQ?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "다이소 5000원 전자제품",
-   "name_zh": "大創 5000韓元電子產品",
-   "brand": "Daiso",
-   "why_zh": "重新補貨再度售罄，超低價電子用品引發瘋搶",
-   "category": "tech",
-   "keyword": "다이소 5000원 전자제품",
-   "news": [
-    {
-     "title": "재입고됐는데 또 다 팔렸다…다이소서 난리 난 5000원짜리 '전자제품' 정체 - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2dTU3anJnNzNRZGs2ZklZUWdBSDFWTklTakdRQzYydnExQ2V6VWxHanJUcElwMjBFWGFBLVRvQmg0eXd5OU1SaWptdzNQN0ltMWxrc253?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "다이소 탈모 샴푸",
-   "name_zh": "大創 防脫洗髮精",
-   "brand": "Daiso",
-   "why_zh": "平價替代方案熱度超越昂貴產品，消費者回購率高",
-   "category": "beauty",
-   "keyword": "다이소 탈모 샴푸",
-   "news": [
-    {
-     "title": "탈모 샴푸에 돈 수십만 원 썼는데…요즘 다이소서 난리 났다는 '상품' - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12Um1FTlppSmJycXljZEVYZWFzY1dJR3ZKX0JvdmJXZGNFS05lVUY5a2RIdW1ETU9WRGZfNHdmMFVPTVhWQ0dlSDNhVTRIcnlsTFRRSW1B?oc=5"
-    },
-    {
-     "title": "머리숱 고민에 돈 썼는데 이게 5000원?…다이소서 난리 난 '제품' - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4Z3hBcEdON3lGT0tXTUdCamxwM1Z4QktKTVlKRzUta0dTYXFnbjBhZEE5ekNIQy1DZkxlNkI3UkstUzFreldxakNybHJKS2NwV1ZuSjdB?oc=5"
-    }
-   ]
-  },
-  {
    "name_ko": "파리바게뜨 베리밤",
-   "name_zh": "Paris Baguette 莓果夜晚",
+   "name_zh": "Paris Baguette莓果夜間蛋糕",
    "brand": "Paris Baguette",
-   "why_zh": "年末蛋糕大戰6種新品上市，業界搶佔聖誕銷售商機",
+   "why_zh": "年末蛋糕大戰新作，推出6款新品搶市",
    "category": "food",
-   "keyword": "파리바게뜨 베리밤",
+   "keyword": "베리밤",
    "news": [
     {
      "title": "'연말 케이크 대전' 달아오른다…파리바게뜨, '베리밤' 6종으로 승부수 - 조세일보",
@@ -274,16 +274,16 @@
    ]
   },
   {
-   "name_ko": "올리브영 블라누스",
-   "name_zh": "Olive Young Blanus",
-   "brand": "Blanus",
-   "why_zh": "上市3個月內入駐Olive Young，參與年末折扣銷售",
-   "category": "beauty",
-   "keyword": "블라누스 올리브영",
+   "name_ko": "다이소 1000원 필수품 (대웅제약)",
+   "name_zh": "大創1000元必需品",
+   "brand": "Daiso",
+   "why_zh": "大製藥推出的超低價必需品在大創上市引發關注",
+   "category": "living",
+   "keyword": "다이소 필수품",
    "news": [
     {
-     "title": "블라누스, 론칭 3개월 만에 올리브영 입점…‘올영세일’ 참여 - 패션비즈",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lcTItclN1a3VxZ3hGMFZnZmdwRUZ4eDdrbUtUTmpSckswOFc2dXhEVnM5bVZLcDZ6TkdmYTA3R2RsVm9raVFTZ1gwSG53bG9E?oc=5"
+     "title": "1000원이라고?…대웅제약이 다이소에 출시한 '필수품' - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVzJMbl9oWU1QeGhOamNKTkhHcE45bUxXeHJhQ3gxMV84OHNjeFNfeXpJa2lKQVFuRl9uMkN6SVZGdlRDbEVtMzhlSWlOTVh0d2cza0NR?oc=5"
     }
    ]
   }
