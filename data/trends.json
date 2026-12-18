@@ -1,109 +1,193 @@
 {
- "updated": "2026-12-17T19:02:07.889079+00:00",
+ "updated": "2026-12-18T18:54:20.365895+00:00",
  "items": [
   {
-   "name_ko": "닭곰탕 밥차",
-   "name_zh": "雞湯飯車",
-   "brand": "차승원",
-   "why_zh": "《편스토랑》主持人차승원開設，吸引大量粉絲排隊，엔믹스等明星也前往，引發開放日排隊潮",
+   "name_ko": "치이카와 해피밀",
+   "name_zh": "Chiikawa Happy Meal",
+   "brand": "McDonald's Korea",
+   "why_zh": "新發售引發全國大搶購，新聞多達15篇以上，消費者新早排隊、限購、甚至轉售",
    "category": "food",
-   "keyword": "차승원 밥차",
+   "keyword": "치이카와 해피밀",
    "news": [
     {
-     "title": "'편스토랑' 차승원, 임영웅도 반한 닭곰탕 밥차 오픈...엔믹스도 등장 [종합] - 머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BbWpMWWhCSk5yb3VJRUJ5NGE3Y29TQXQtU1hnUml5eFhjQ01kVHpsSmtrdUloeEZ4RHJlRmY3NDVHOVo3aVFuN1Nxb2JOaGlsaW9fZVZNS3dESjBmYnlkX0ZWZC0tMjh3ZHktSGlScmZXcHfSAXhBVV95cUxQcDFJSTNtaGxUOWNuTjQzMFg0N1ZBVGxIbWcxaWlraktzckE2eENfcFZyQ1BHZGI1cm1NdTZMVnRwX1I0NXFQdTVjLWRLY0VkY2RUSkhnUlJkVG1qLTV2YjE3MWN6ZElWQnc5WkppQXdJM3kyNmJ3OGU?oc=5"
+     "title": "맥도날드 ‘치이카와’ 품절 대란…일본·홍콩은 구매 수량 제한도 - 에너지경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFcE9ONmRNSlQxZGpBb283dFBPQUVDSWN5SUlPN2ZpUVFheEJ2bHNJTk5zV0laUDdMdHQxbnB4RUFIRTZDT1V5U0RjSHQ2RDRSRFNvaG82V2tzTDg?oc=5"
     },
     {
-     "title": "‘집밥 마스터’ 차승원, 밥차 오픈런 사태…엔믹스도 다녀갔다 - 동아일보",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ja3pRUkxpYVo1NlRUUWJZcXRHX2NYZjNLLWJFZGw4WndDUi1IUlhyNTFFclV3bzRGNDZWdVVjRGt0MDQwM3ltbHlIeVdkdDloOE92T2ZzWEF6VXNTdTRvSzFFYzhieEJOQ3lxVno1c1k1cGJDblBCUTBQOXRjd9IBZkFVX3lxTE55MWtlLTMyNEQyYzluSEFSZm90MUM5c01hVGxkam90SG5SU19ZRFlMSDdzaFlEN3h2aURoMFVFSHIxTW14U3M0MUROdHlNTjdRNXVPZjh4RFhnZXl3LUtudmxWMTBpZw?oc=5"
+     "title": "\"노재팬 운동 기억해라\"…韓 치이카와 품절 대란에 日 네티즌 조롱 - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoLXotZldSVV9YcmpTbTNPZkhSVWpoaTAxOGxLM19Tb2RxM0k2TEppdHZLc3c2MXNFbWl2QjV4WXVaVWZTSWdPYjF3ZWw0cEtBVElqSnBJS0VmbFdFX1hXeg?oc=5"
     },
     {
-     "title": "'편스토랑' 차승원, 임영웅도 반한 닭곰탕 밥차 오픈...엔믹스도 등장 [종합] - 아이즈(ize)",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90Y1BKZmV5cUExOHBSeEFHZDlYeVd2RTR4d3VkMlpLcVhxOWpaQUdHMUxmUE5Ra1FXWlR6MnpicnY0bDBIQXJTQVo1YlVpWktyR05VOWFucXJhYlJScHNVOEZRVElid9IBakFVX3lxTE1hWWJZOTg2MUE2bUF4b1RJeHJSVWhvQ1o1dUMtZmx0OUxzWVF5cUh3aFR2WlZ0UXk2ck5qQ2xmVXZYOFVKUlltbGcyeGpqSHF6ek1SUDVIX3pRYTJiUTJEN29iTjFCWFFpa2c?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "한국식 소금빵",
-   "name_zh": "韓式鹽麵包",
-   "brand": "便利商店",
-   "why_zh": "日本鹽麵包風潮延燒韓國，加入大量奶油的韓式版本成為新熱門零食",
-   "category": "food",
-   "keyword": "소금빵",
-   "news": [
-    {
-     "title": "일본서 다시 부는 소금빵 열풍…버터 듬뿍 넣은 ‘한국식 소금빵’ 인기 - 아시아투데이",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMEJkUmdDV2VSU2ZNeVhYcDA1SFdJLUNfclpGT1JsYlBIalVyaFNzQ19hTjhUZXZhb1JYZDZJT3FnVU9PNTF2V2pQUWE5UUk3LUllS0RtN3dZZG1YcGY2ZFR0YjNUSnFBWXNjSjVB?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "닌자 크리스피 프로",
-   "name_zh": "Ninja Crispy Pro氣炸鍋",
-   "brand": "케이엘제이컴퍼니",
-   "why_zh": "與人氣YouTuber요정엄마聯名團購，引起高度關注",
-   "category": "tech",
-   "keyword": "닌자 크리스피",
-   "news": [
-    {
-     "title": "케이엘제이컴퍼니, 요정엄마와 ‘닌자 크리스피 프로’ 그룹바잉 진행 - 뉴스로드",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRZGxYeVNaTG1zZWpYT09qQ1FMdDFuaVZjUlBwX3RGdUNjSEpBNUJwby0tX3hiSWZIalgycmxSU05WV2JKVVMxWVJGMW9TUjRheUliaDEyX2IwRFpMMUNyamRJYkQtWkNjQXYtRdIBb0FVX3lxTE14OXU2eldMbDBqZ3BoZzFWclJfUXJFZVJzM0tYSTMtdE5NbVQxYkxjZE5FU3MxdTgwWXJNN1R4SVRJQ3lOQWNKY3R3Qm9scWliY3ZyYjBsTW4zOXZDSk9HQUtGYmh6cEdOMXNrbVZOcw?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "쿠쿠 에어프라이어·그릴 겸용 신제품",
-   "name_zh": "CUCKOO氣炸烤爐二合一新品",
-   "brand": "쿠쿠",
-   "why_zh": "新款產品支持把手180度旋轉設計，解決空間利用問題",
-   "category": "tech",
-   "keyword": "쿠쿠 에어프라이어",
-   "news": [
-    {
-     "title": "쿠쿠, 에어프라이어·그릴 겸용 신제품 출시… 핸들 180도 회전 - 한스경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Jb0lQT3BlQWM5UGRFaGk4UHRCbmJnNTU2RGx6eHllajhxVEhNazZSUmx5YWdNYkg2R2VJRXhfS21OLTFLc2RlSmZWeHpXS1dFODU2bTVCQUtmeHh1RjRXTmlpQkdYV1I5NVlkTNIBb0FVX3lxTE45azdvc1YxUF9LN09Bd01DV0xkd040M3N4cnZLU3N3RVpDMlhmRmo0dVFxT2cxbURPVjB2WmE5dXF3aUdJTFVuckZReG94N1UxZXFlSXFyRGpqYUFPRHZqWWdDdWVpbVZ1SkZJV3ZTcw?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "반전 호빵 신제품",
-   "name_zh": "反轉糕點新品",
-   "brand": "便利商店",
-   "why_zh": "今年冬季糕點銷售預期下滑，但新商品推出後一天訂單量增10倍",
-   "category": "food",
-   "keyword": "호빵 신제품",
-   "news": [
-    {
-     "title": "올 겨울 호빵 안 팔린다는데…하루 주문 10배 몰린 ‘반전 신제품’ - 세계일보",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YcERqVGtBV3YtdjZsMmdjaDEtaU9iV0RsYlBkNi13c29kWkxuOG1kVW9tUTNxRkdYVEx6QWVQZEc3ZW1qRHZrVzZHTlhVTXpjeG11elRoRWw?oc=5"
+     "title": "5시간 대기에 되팔이까지...맥도날드 치이카와 대란 [자막뉴스] - YTN",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKVGk5bVF2NU1zQ3lZNmFBWlF3TERJZndsTGZJU1V2Nmt3UndyQmxIcmwtX0l4dUhmdmhHeE5aMUthQjJ1ZnBWOV9SZmprU0pxX1Z6VmZKN3h6Vk1DR292NHd0Rl9pVW5ubUlzSDVyQ3oxaVd4Vmc?oc=5"
     },
     {
-     "title": "겨울 간식 호빵, MZ세대 사로잡아 - 보건신문",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MQkJETDVmc2IwbUdzSkVzNi1UZ2tVaGZndG02SGx4WlpVNWNNTnpCdDBGLXBnSEdPQk4yVGtGTGp4eXFzOVpIWktmcUtFWFYzbnQ4MHFGVVdRQThfbDY2dzlrUEU?oc=5"
+     "title": "\"노 재팬 한다더니 대체 뭐 하는 짓?\"…韓 치이카와 품절 대란에 日 누리꾼 조롱 - 뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85OTdGMXF2UUVKUXBqRmRaaHBHYTBJU3RFaV84NlJoaUZGd1ZUcVJKYlJPQll5ZGVnYzJIekoya0dDdWJVSlU5UUJhSzVSS25VRXltZzVXckVOcDRoenRlbTdR?oc=5"
     }
    ]
   },
   {
-   "name_ko": "이미인 모닝 쉐드 아이패치",
-   "name_zh": "IMEMINE晨間遮光眼膜",
-   "brand": "이미인",
-   "why_zh": "針對當前流行的『晨間遮光』趨勢推出貼片式保養新品",
+   "name_ko": "로이드 손목시계",
+   "name_zh": "Lloyd 手錶",
+   "brand": "Lloyd (로이드)",
+   "why_zh": "金惠景夫人配戴款引發風潮，13萬元國產手錶被誤認為7000萬元名品，全國缺貨",
+   "category": "fashion",
+   "keyword": "로이드 시계",
+   "news": [
+    {
+     "title": "까르띠에 아니고 10만원대 로이드…김혜경 여사 손목시계, 품절 대란 - 주간조선",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGa2xYVmVkNVgzYmF6UnQ2QzRqUzhGX0xmeHZGcmpIWmtZMEVJWUNENXdJRGdJZm9xTlBFbVpvRl85dWVlSEVLd3kwVmRhQUpnU05PNmdhelFOazBuZkFab1Ztb01TU01DeXpn?oc=5"
+    },
+    {
+     "title": "까르띠에인 줄… 김혜경 여사가 찬 국산 손목시계 '품절 대란' - 한국일보",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrTUFsb1ZaMlhuSEFwY19UeE9FanNSVjNiUk1UWTV4cEZDUGw5YlJXMlJyd0VtUVdoczhEZXN6WmRpYzZVWmtTVlJQeHRzclFjaFZuazdVVzMxcmpWTDRaVUN1Rld0NVlVUVZiUFVsaXlvX03SAXNBVV95cUxQa01BbG9WWjJYbkhBcGNfVHhPRWpzUlYzYlJNVFk1eHBGQ1BsOWJSVzJScndFbVFXaHM4RGVzelpkaWM2VVprU1ZSUHh0c3JRY2hWbms3VVczMXJqVkw0WlVDdUZXdDVZVVFWYlBVbGl5b19N?oc=5"
+    },
+    {
+     "title": "金여사 착용한 '까르띠에맛' 시계 품절대란… 내년 3월 재입고 - 대전일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YTZHZnAzMmg2cURSLTR5NWNiTHZ2TlZqZkVKZGEzNVRUZHJwclhZQlZnQVRDQno4VWktcmVnc05MNEpwa3gxS3ZJYXVoY1p3cnBISEdOWkFJblhrOXJKLXB1RUJOeTI5dXRVWXFSb9IBc0FVX3lxTE80XzRxZnItQVJJdm9VcU1NNHJoNG03dG5VOElhUWF1S3hMTGdTSThYNGdNN24yODZNcU9UamtXdU8tSkMwOXNfdnVKSUFFYmZ1d3FhTVN1cXZqUFRaWkY1SGhxV2VKTjlsYnFhNmVheFdSMDA?oc=5"
+    },
+    {
+     "title": "“7000만원대 명품? 13만원인데” 김혜경 여사 손목시계 ‘품절 대란’ - 서울신문",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUNCdGRtR1BEdHV0YmlRZVo1ZUp2eHBScnBGY0JOSk5oUnE1SUIyS1k1ejZhbVdaQzRDTmpwb05ySmtIZXMtQmN2VlBGTnBCbml5bEMzREUwWTFXeUxNS1AySlBmeU15WG96T25HOFZVckxKM0IwSlJMZS1PamxteA?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "다이소 5000원 패딩 조끼",
+   "name_zh": "Daiso 5000元羽絨背心",
+   "brand": "Daiso",
+   "why_zh": "僅售5000元的羽絨背心引發品質大關注，新發售即缺貨",
+   "category": "fashion",
+   "keyword": "다이소 패딩 조끼",
+   "news": [
+    {
+     "title": "패딩 조끼가 단돈 5000원이라니…다이소 내놓자 '품절 대란' - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcjEtSnVMR1hEdFdZWHhwWU1BTUNCUnlLYjZDTERtUnhFeVR0cDM0cTNPNXl6N0FROFBkUlpvaHdDRDBneFZwR0JiUVpvOFVjWU9hZ2REMlBQUQ?oc=5"
+    },
+    {
+     "title": "5000원짜리 맞아?…다이소서 품절 대란 일어난 '신상품' 정체 - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxTHlHNHBiaFIxUkxHUGZFTlctRGFPc2swZjNTMXlqUlFGLTlzOTlPcDZGSDU1RTBRcXRZU0pfMzJmdDBpWXdNRVdfa2lwdDBfVUY5VjVB?oc=5"
+    },
+    {
+     "title": "'5000원의 행복'에 푹 빠진 한국인…한 달에만 500억 긁었다 - 이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFluWS15cVBQN3F4aERmZ0tuTG05cTJZaHNGX2lfZHhkckEyZDhRTWlTSGE4T2VFZ0Z5RHkzVnB2T3l3dzIwU3FEZHBXQlBWVi1Ucnd3LVc4bzZvMzJIMk9adkk3VDhZYWw1b2lzazNlc3BVajN1MGNzbEtsT1BNMg?oc=5"
+    },
+    {
+     "title": "하루 300상자 생산하는데 주문량은 3000상자…내놓기 무섭게 다 팔리는 '이 제품' 정체 - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Kc1FjUVN2UVZSaURuYzZDeDBKb0tBdlZuMHpNSExpMUI4aGdrYWZuY1NEcF9WS0FfSWZSS0RXbUl5UjF4Q1IyeFRLOEZMaTEyM1JrdjFB?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "CU 머랭롤",
+   "name_zh": "CU 蛋白霜捲",
+   "brand": "CU (便利商店)",
+   "why_zh": "SNS爆紅甜點，便利商店業界首次引入，2種新口味上市",
+   "category": "food",
+   "keyword": "머랭롤",
+   "news": [
+    {
+     "title": "CU, SNS 화제 디저트 '머랭롤' 판매…피스타치오·라즈베리요거트 2종 - 서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zc0ROUFdIVEZMS01JcWlNWU9HQ01TWDl6ZnhjSkoyRG1pYkZnaFFOVGp4eC0zbWhMSjFGSC1odmluQ2hLYWtLYWswVVRTbm5iMDJkTmJvY1U4NWVieXNubFhESXE?oc=5"
+    },
+    {
+     "title": "CU, SNS 인기 디저트 '머랭롤' 업계 최초 출시 - 뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUWdyZzRuRnI3QU1yOV9vOEhMakVaZGU3SWo5VWNURUVyTlRPQ1dUS1VNbDV6TEpSa1Bsdy0wX29EMXpqWVJqbXkzcmEtVnBLZFB4QVBNUnJjRHo4?oc=5"
+    },
+    {
+     "title": "CU, SNS 인기 디저트 '머랭롤' 출시…편의점 업계 최초 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04clhaX29XYUZwRXhKWFNtSnd4WEZkbERUaFRjZkZINVlTa0dKZ0F6TXZCTmJjeTJlclZWeVBtTkVmZ1dfWkhKei12OGFXeXhZalVvY1MxUXc5ZTTSAWBBVV95cUxQLVBrUk1rMFR3MVVYdC1za2FOeGlydkoxSXpzbTA0NHNaREx4QlI5RWhfTkVac1lrOVo1aTBRU0I4d3pvOE1wdUROYV9BODNjRnNRRkpnc3RzUGJ3M3NCemg?oc=5"
+    },
+    {
+     "title": "CU, 편의점 업계 최초 SNS 인기 디저트 '머랭롤' 2종 출시 - 데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEpWb3pQTDlNRjFhUDRubExDR2pnMWs1eW5lYm02Z0gwTGpzbzZ0T1hMM2F1aWFwN0I1VU1qamVoSEllbWdxNDBKaVdUZTROYjVtLWM4VGdfS2xsektYNV9Pd1dic1dPdmhlUVNxUlRlYzIwNVpoYkJObEVlZGt3LXR1aTZadw?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "롯데리아 한정 버거 재출시",
+   "name_zh": "樂天利亞限定漢堡重新發售",
+   "brand": "Lotteria",
+   "why_zh": "消費者強烈要求下重新發售「리아 불고기 레드」及「리아 두툼새우」，品質升級",
+   "category": "food",
+   "keyword": "롯데리아 버거",
+   "news": [
+    {
+     "title": "‘품절대란’ 롯데리아 인기 그 버거 재출시…‘맛 품질 업그레이드’ - ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FMFBodDJjMkNPdl9qNlJGbEJfcTl1WjBkQ2EwYmZqYURwZ3FhYXp1cUxWcHF6ZmRzV21Ldl9xSDRIUGI4TmxrRTluQjhucUNSaE5EZk9sV3hOVmpvM094U0w4d0h0cV9PUkJwZA?oc=5"
+    },
+    {
+     "title": "롯데리아, 고객 요청에 ‘리아 불고기 레드’, ‘리아 두툼새우’ 한정 재출시 - 남다른디테일",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9DcDZCUGtKR1lLWXBSSjhMVzlTNU16TUxtMFZ3NEdXZW1sRWh1ZGVIR243RVgxY2loZ2R5Z2ZTam5FQQ?oc=5"
+    },
+    {
+     "title": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 고객 요청에 한정 재출시 - 굿데일리",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fZ0hPYTRxNG5GX3ZtejFPa1MxOEpRWVB3VWJDemMzNnNVUkY0aW12dVliZDVmOEhocndEN3RuMTdjbXQ4MEtjTHkyZFZuU0R1MnYzMjhkUEpyY01MODcwb2dmeUJKdklvVDVWQU9YelBndUVh?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "신퀸타 이마트 한정판",
+   "name_zh": "Sincinta Emart 限定版紅酒",
+   "brand": "Sincinta x Emart",
+   "why_zh": "為慶祝emart33週年推出的限定版紅酒，獨家販售",
+   "category": "food",
+   "keyword": "신퀸타",
+   "news": [
+    {
+     "title": "금양인터내셔날, 품절 대란 와인 ‘신퀀타’ 이마트 33주년 기념 한정판 에디션 단독 출시 - 뉴스로드",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yUjNCWmdWNGdjZzFZY2h1QlNqRmJwRk91ZHphWXg4NGdKZWVybUpsaEFVaktXTGFiUlVMX2E4ekwzaW1YekRPVVUzVUEyVDVoNW14ckJORkZqdlFmWVJjSWtKclpyQVRxcE8w0gFvQVVfeXFMTjFRZHBFZzdXQ0hUTE9aMWtqa3lucldMSnZ3OVliLTgwelVLMWFwR3V1RFhCQ0w2eTgxR09nREFPZTdMQXhiLVZQRENTazNJMTdLUC0zTmR3ZUFCa21kcE9TY2RER2VOU1l1eTFUSDMw?oc=5"
+    },
+    {
+     "title": "금양인터내셔날, 이마트와 33년의 역사 담은 ‘신퀀타’ 한정판 출시 - 세계비즈",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GTjZPMkwyWUJaWWh2WmNaUm1oVVdueFVCMFRsU0JENHVBUExWMEoxZXBvSVRCampNT2lXUGVwZ3RvRFVsUGpFQmxha2xpbzhCdVZzRmp4amxCc2Zx?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "이디야 피자설기·콘치즈설기",
+   "name_zh": "EDIYA 披薩糍糕·玉米起司糍糕",
+   "brand": "EDIYA Coffee",
+   "why_zh": "新品組合熱銷10萬個，消費者創意食用方式帶動長期銷售",
+   "category": "food",
+   "keyword": "이디야 설기",
+   "news": [
+    {
+     "title": "이디야커피, '피자설기·콘치즈설기' 10만개 판매 - 스트레이트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FTFVrRV9HVVktbm04UmlFOGtzd09FX3NETEVGLW5wWlBrSnlsVl9OV3VCbjZKY1k0T2NRNGI1UzhrVHMyVnpnRE5UaWEzU0RhRzU5YlhDX3FYNi1IX0x6UVE1aHgyejNTRnhTMkFwaDI1VHPSAXdBVV95cUxNaktGbDFUMmlIRkotWGo4c1ppS1dMdnkwZ3Q3N1NOdzRqTlF3cVVuNzN0WldqSDh5cDFzZkNnek1XMW5JenpOM3RiZjgyaEc2bnJMRmd4SXVpbDlVd3VXNElPbzloWE5Jc3c3OEdmVTk1akhtbV83OA?oc=5"
+    },
+    {
+     "title": "식음료업계, 소비자 이색 레시피 타고 장기 흥행 제품 확대 - 로이슈",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2QmRrR2JMUFNkTFJSdUVrTTE4Nm1JaHBhVnN6OVRLb2pVVTBLU216NU5obmZRSXlPUGhqeExyVkVOUy0xSHFsaXFEdkY0X3c5cXZMWmRzQUQ5MnBlaGx0amZoUTlmQ0J2NVBhak5KdmlyemxWbjNCVnZ3?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "다이소 모닝 아이패치",
+   "name_zh": "Daiso 晨間眼膜貼",
+   "brand": "Daiso",
+   "why_zh": "跟風晨間護膚趨勢，新推出的貼片型眼膜相當熱賣",
    "category": "beauty",
-   "keyword": "이미인 아이패치",
+   "keyword": "다이소 아이패치",
    "news": [
     {
      "title": "이미인, ‘모닝 쉐드’ 열풍 겨냥한 아이패치 출시… 패치형 스킨케어 시장 공략 - 얼리어답터뉴스",
      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wazJnZVZWdXZUSEZaOUVuQU90U2RxSlRoOG8tb0YxaFFKcUNWMndHVUlXNXhQYU9oUXlCNzlLQUZ5ZXhpTjc2LQ?oc=5"
+    },
+    {
+     "title": "뿌리고 5분만 두세요…반년만에 10만 명 사 간 다이소 3,000원짜리 '필수템' - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jazlNMFF0eTNhODk1dFZtZFJmS2hxZS1KRnJOM01oZkhiR1AzZy0wb3lwd1plM3VzM3pUOTVoakI0M21MWVlNOV81RndiMkVyamgwN1J3?oc=5"
     }
    ]
   },
   {
    "name_ko": "스크럽 대디 포켓몬 에디션",
-   "name_zh": "Scrub Daddy 寶可夢聯名版",
-   "brand": "스크럽 대디",
-   "why_zh": "與寶可夢聯名推出2500盒限定版，2500盒全售罄，無신사新品排名第1",
+   "name_zh": "Scrub Daddy Pokémon Edition",
+   "brand": "Scrub Daddy",
+   "why_zh": "與寶可夢聯名限定版2500盒銷售完成，Musinsa新品排行榜第1位",
    "category": "living",
-   "keyword": "스크럽대디 포켓몬",
+   "keyword": "스크럽 대디 포켓몬",
    "news": [
     {
      "title": "스크럽 대디, '스크린 대디 포켓몬 에디션' 2500팩 판매 완료…무신사 신상 랭킹 1위 - 한국경제",
@@ -112,10 +196,38 @@
    ]
   },
   {
-   "name_ko": "해피바스 오리지널 컬렉션 금목서 바디로션",
-   "name_zh": "Happy Bath金木犀身體乳液",
-   "brand": "해피바스",
-   "why_zh": "推出新香氛身體乳液系列，符合當季香氛趨勢",
+   "name_ko": "네이처리퍼블릭 바이플라워",
+   "name_zh": "Nature Republic By Flower",
+   "brand": "Nature Republic",
+   "why_zh": "榮獲Daiso美妝大獎3冠王，產品人氣居高",
+   "category": "beauty",
+   "keyword": "바이플라워",
+   "news": [
+    {
+     "title": "네이처리퍼블릭 ‘바이플라워’, 다이소 뷰티 어워즈 3관왕 - 의학신문",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aY2hPWkFkY2taemxrWEdoUzdfRzRqVTNWTVpZQjJaOWxvdTh0RUh5Uk13RXVXalpzWk0yU1R6ZzJnbUlZOHRxcWZMMUJMXzFVREd3Rzd4LWNYYXoxdnEyYWxyNjFrRW5yX3c?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "본셉 다이소 뷰티",
+   "name_zh": "Bonceup Daiso Beauty",
+   "brand": "Bonceup",
+   "why_zh": "在2026 Daiso Beauty結算中獲得5冠王，新品上市熱銷",
+   "category": "beauty",
+   "keyword": "본셉",
+   "news": [
+    {
+     "title": "본셉, ‘2026 다이소몰 뷰티 결산’서 5관왕 차지 - 주간신문씨엠엔",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DMUNweFFCQy1aTXhGVktWb3ZnZ3RGVDNob1Bub0hlRTlWOC1kU0hPeS1IZ2poRWlEdFBXVkZhbWF3dDR3dXJYbWxYVE9vOEJQQi1aLWE3WDJZRkJjOENtbEpyQzlSZHROYXZF?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "해피바스 금목서 바디로션",
+   "name_zh": "Happy Bath 木樨香体乳液",
+   "brand": "Happy Bath",
+   "why_zh": "新推出的金目樨香氣體乳液加入原創系列，香氛美妝新品",
    "category": "beauty",
    "keyword": "해피바스 바디로션",
    "news": [
@@ -126,120 +238,48 @@
    ]
   },
   {
-   "name_ko": "세븐일레븐 대만·일본 인기 간식 3종",
-   "name_zh": "GS25台灣日本人氣零食三款",
-   "brand": "세븐일레븐",
-   "why_zh": "便利商店獨家引進台灣、日本人氣零食，配合年末聚會需求推出",
-   "category": "food",
-   "keyword": "세븐일레븐 신상 간식",
-   "news": [
-    {
-     "title": "세븐일레븐, 대만·일본 인기 간식 3종 국내 단독 출시 - 팝콘뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORWt3bWRLcEE1RWt0NkFmYk1sbUc2MC0yRnd5RWNFS3MzRVJ4WXRqWlFRSmxsd2FWdUU5d182R1NCTWVpV2NRazllcHZ4TDhnbmlYUncyelN5OFZxUVJEOWljMHdURUtiZ0hJYU9n0gFyQVVfeXFMTmZSNUxyaUEtV1U0Qmo0a3VpTEVhX0NSdUFCS2lieG5NcVcyclRBbFZwTF93ZGFfZFdOZC1FcFphM3dLdGUtV0VIV1VzQkgzVl9NVTZlZjY5N0sxUVRGNldUT1J6cHhOb0N6NWI4Nk9hVDR3?oc=5"
-    },
-    {
-     "title": "[푸드·다이닝 트렌드] 세븐일레븐, 대만·일본 인기 간식 3종 단독 출시… 연말 홈파티 수요 공략 外 - 베이비뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iUGtZNlplTWx5TDZET2Z4T0xzMFBYbkh6V1BGNWd4SWM4QUgyTkgyZFItR2ZTNDMwa0NBaGh5cUY5Z2U1ckJRRjFrWm1DUXZSajBvLWJYdmlHVFg2WHZLX3FYdl82N1ZMVHlMUw?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "로이드 손목시계",
-   "name_zh": "Lloyd手錶",
-   "brand": "로이드",
-   "why_zh": "金慧京女士配戴的十萬元級國產手錶被誤認為卡地亞，引發品質潮，全國缺貨",
+   "name_ko": "경량 패딩",
+   "name_zh": "輕量羽絨衣",
+   "brand": "Various (다양한 브랜드)",
+   "why_zh": "今冬必備商品，從5000元平價到200萬元名品全價位熱銷",
    "category": "fashion",
-   "keyword": "로이드 시계",
+   "keyword": "경량 패딩",
    "news": [
     {
-     "title": "까르띠에 아니고 10만원대 로이드…김혜경 여사 손목시계, 품절 대란 - 주간조선",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGa2xYVmVkNVgzYmF6UnQ2QzRqUzhGX0xmeHZGcmpIWmtZMEVJWUNENXdJRGdJZm9xTlBFbVpvRl85dWVlSEVLd3kwVmRhQUpnU05PNmdhelFOazBuZkFab1Ztb01TU01DeXpn?oc=5"
-    },
-    {
-     "title": "金여사 착용한 '까르띠에맛' 시계 품절대란… 내년 3월 재입고 - 대전일보",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YTZHZnAzMmg2cURSLTR5NWNiTHZ2TlZqZkVKZGEzNVRUZHJwclhZQlZnQVRDQno4VWktcmVnc05MNEpwa3gxS3ZJYXVoY1p3cnBISEdOWkFJblhrOXJKLXB1RUJOeTI5dXRVWXFSb9IBc0FVX3lxTE80XzRxZnItQVJJdm9VcU1NNHJoNG03dG5VOElhUWF1S3hMTGdTSThYNGdNN24yODZNcU9UamtXdU8tSkMwOXNfdnVKSUFFYmZ1d3FhTVN1cXZqUFRaWkY1SGhxV2VKTjlsYnFhNmVheFdSMDA?oc=5"
-    },
-    {
-     "title": "까르띠에인 줄… 김혜경 여사가 찬 국산 손목시계 '품절 대란' - 한국일보",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrTUFsb1ZaMlhuSEFwY19UeE9FanNSVjNiUk1UWTV4cEZDUGw5YlJXMlJyd0VtUVdoczhEZXN6WmRpYzZVWmtTVlJQeHRzclFjaFZuazdVVzMxcmpWTDRaVUN1Rld0NVlVUVZiUFVsaXlvX03SAXNBVV95cUxQa01BbG9WWjJYbkhBcGNfVHhPRWpzUlYzYlJNVFk1eHBGQ1BsOWJSVzJScndFbVFXaHM4RGVzelpkaWM2VVprU1ZSUHh0c3JRY2hWbms3VVczMXJqVkw0WlVDdUZXdDVZVVFWYlBVbGl5b19N?oc=5"
-    },
-    {
-     "title": "김혜경 로이드 시계 품절 대란...\"7,300만 원 까르띠에인 줄 알았는데\" - 내외일보",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55M2hsY3lPSmdVLUw3VjBUamlrY2dybnktSVVmUi1LOUlpLTZwRlI3MTQ0c2dLRXVyb0VkNDIxS0ZtaUlvVlR3dHZ2cnBJcURvNWxtWEdqVXBsbk14ZVNEV01OWm01X25SM1FqNVBvMA?oc=5"
+     "title": "5천원 다이소부터 200만원대 명품까지…가격대 가리지 않는 경량 패딩 ‘인기’ - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmQ0QzN3FGa0hINmp0UXl2bEFBY3hMaDFGMVdXZk5hYWJWWWp3dGdxTm5IQUQ5MzA1aTN1LTRQZTltdXdPTlp4d2FROFZBc1ViMm5CbmJR?oc=5"
     }
    ]
   },
   {
-   "name_ko": "쿨리푸드페스타 한정 상품",
-   "name_zh": "Coupang Eats美食節限定商品",
-   "brand": "쿠팡",
-   "why_zh": "美食節開幕吸引23000人參與開放日搶購，多款商品完售",
+   "name_ko": "쿠팡 크리스마스 완구 세일",
+   "name_zh": "Coupang 聖誕玩具促銷",
+   "brand": "Coupang",
+   "why_zh": "聖誕節檔期，15,000種玩具限時優惠，依年齡推薦客製化方案",
+   "category": "kids",
+   "keyword": "쿠팡 크리스마스 장난감",
+   "news": [
+    {
+     "title": "쿠팡, 크리스마스 완구 수요 공략…연령별 맞춤 기획전 - 한국면세뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15azYybDFLY3FDMHRraE9HVTZJZ2lGeXE0aGhTcURlckxPUGloaExabFgwaVN2WVNDTWFobFdYNk9ZUUpNbVk0RTNHZDBPdk9oZlNoY0kxN0tEV2RpNmoxTHNyZmVxSmg2Tnc?oc=5"
+    },
+    {
+     "title": "쿠팡, 크리스마스 장난감 1만5000종 할인···취향별 선물 찾는다 - 스마트비즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNM250b0JVNXRXMXdxcndZS1lFUHlhd3p1d3o0ZDk5UXJ5SVZ5UkplUTdLR1MwZTMyQVNYNERZc1JjQ0p3Z19GdENPR2dUVkNkaHJhbkhFNUUtVm1qQ2Q0cjl2SDl5REo1MFpNWg?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "세븐일레븐 대만·일본 여행 인기템",
+   "name_zh": "7-Eleven 台灣·日本旅遊人氣商品",
+   "brand": "7-Eleven Korea",
+   "why_zh": "便利商店獨家引入3種旅遊地人氣商品，新品上市",
    "category": "food",
-   "keyword": "쿨리푸드페스타",
+   "keyword": "세븐일레븐",
    "news": [
     {
-     "title": "[현장] “연차 내고 오픈런했어요”…2만3000명 완판 ‘컬리푸드페스타’, 뭐가 달랐나(영상) - 마이데일리",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fRTR4Y1dBQm1xN0JOUU1jeEdjeTY0Tzd5ZUxOWWc5WHVZOXk1bjhrT1Z1ZGVDRmNIYU5RSWVZVzRoQzVzRnFSMVFlX3gwWlhlN0hqNVNqMkd3QzNranJKeQ?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "12월 신상 화장품·생활용품",
-   "name_zh": "12月新上市美妝生活用品",
-   "brand": "多品牌",
-   "why_zh": "12月第三週多款新品上市，包括各類美妝、生活用品",
-   "category": "other",
-   "keyword": "12월 신상",
-   "news": [
-    {
-     "title": "[새로나왔] 12월 3주차 신상 리스트 - 디에디트",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9aTmYzSkdxQ3NVUnJaTDNLbE5jcmc3S2FDdEhhX3BVeXltWVRhTFJzVFd0SzJKTjQ4Y015bXFvMnoydw?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "더 큰 돈명태 오브제·마그넷",
-   "name_zh": "加大版錢鱈魚擺飾·磁鐵",
-   "brand": "조폐공사",
-   "why_zh": "韓國造幣公社推出新尺寸的傳統幸運物擺飾，作為新年裝飾品",
-   "category": "living",
-   "keyword": "돈명태 오브제",
-   "news": [
-    {
-     "title": "조폐공사, ‘더 큰 돈명태 오브제·마그넷’ 2종 출시 - 충청뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RUp0d1V4R0RjRmhKNDlWRTZjeTJOWTl5WUZrLTJ3ZWk1NTNoczdsdXhiZGhqbUFWbEs5R3dTZXktTkhaR2E1cmRVYVMtc3hoZTFnSVdVUjhCcGwxMjdJS25uZkZXMm9oRE80?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "보라색 패션 아이템",
-   "name_zh": "紫色服飾商品",
-   "brand": "多品牌",
-   "why_zh": "紫色流行趨勢帶動銷售，相關商品銷售額增長846%",
-   "category": "fashion",
-   "keyword": "보라색 패션",
-   "news": [
-    {
-     "title": "\"색깔이 매출 가른다\"…패션업계, '컬러 마케팅'으로 불황 돌파 - 연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qZGNCTGIxTGEzd0x5Z1RSaEs2Rk10a29ERG5ib2tNN214djlvZ2JLRWplaFJCdGpyS3RkMlRyV21sVzQtamNFTzN2Yk1sTk9USEJ0RV9YX1c4alXSAWBBVV95cUxNazJrWlJOZ3dZaExPZ0lIOUhvTVpwRFJZOFFUa1ZLU0w5MGJrTjFkQUpxRC0yTHNJV29qYUdhMS1WZmp0MW83MEVtMkFpZTg1bnU3RUVnUTFzbWJwWF9qWUg?oc=5"
-    },
-    {
-     "title": "보라색 열풍에 매출 846% 급증…패션업계 '컬러 마케팅' 총력전 - Dosya Haber",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOSXdUb2hOZFRWeVB2UGo1Y29wclJzQWM3Ym8yRXo1eEYyVXB6Vm9pSzF3SFlvOG5fNTlnN01BenJ4LS00RlV5dVlMNVM3cHMtcGxEdTZ4TkdBMXBjVWFVeERzbmM?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "소형 주방·생활가전",
-   "name_zh": "小型廚房生活家電",
-   "brand": "多品牌",
-   "why_zh": "1人家庭增加帶動小型家電市場，空間高效利用產品受關注",
-   "category": "tech",
-   "keyword": "소형가전",
-   "news": [
-    {
-     "title": "[가전 트렌드] 1인 가구 늘자 소형가전 주목… 공간 활용 높인 주방·생활가전 인기 外 - 베이비뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcjJhUzJ5WklpX0h5YXA0bW5iUGRtbDRUWi1oUkc4eG9KZ25zSkVSSWRYOEtsZUY3Ri1HV1Q0b1ZhcTI4bWxxTjVWNFNSUllxeFF3NGI3bER2SWh0U3JzTUNGdTJKZFh5VlBveQ?oc=5"
+     "title": "세븐일레븐, 대만·일본 여행 인기템 3종 단독 출시 - 파이낸셜투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNHdHRlROYVNqbFhXUV9EeVd6My10Wnl3UzVDTTNwXzNLOWR0NWNCeTZuSURkUC0wS0szb0Q0bzJmdDVudVJwYVBDaG5FUEUyRnlKZW1obGdVMzBZWlllQ2ZSNWxwdWJ6a3fSAW5BVV95cUxQTXZQVS13Zkp3Y29hZ2Z4RlJ1RHhsQlJVenU5RGd0bjZVWENXTi1UY0RPRk90TWE4ZGpoSW5YT2NEdDdEQ3lXYVB5Zk51Q0xlbm9meWhjS3NydlFGcUgxMWcxbXFHbjlDTWdwbjhuZw?oc=5"
     }
    ]
   }
