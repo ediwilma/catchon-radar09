@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T06:39:54.553609+00:00",
+ "time": "2026-12-22T15:51:58.725818+00:00",
  "ok": 0,
  "waits": 0,
  "usage": {},
@@ -7,43 +7,43 @@
  "errors": [
   {
    "account": "boboo.sang",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:46 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AKWGrOEO0Q8omaHoIbFB6GW\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:33 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A7oPQAYL3AYJMxyqrDhJrvi\"}}"
   },
   {
    "account": "masoyu_",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:46 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ADGPH6zXEkXahBjVFPF7z8A\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:33 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ABjz0OW1rKkIcej4NfF9_dl\"}}"
   },
   {
    "account": "_yuki.home",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:46 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ANJnY2qj7t4c_W440CaxVP3\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:33 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AOoTn5fZ5RFwMRN021Z7Yiz\"}}"
   },
   {
    "account": "toribam_mom",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"Az7TQBMABNOn0Q-LBxJoDoe\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:33 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A-EJ7iHvGmmI5insyMMdbPi\"}}"
   },
   {
    "account": "seojung_kkk",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AbiDx4apTPEKKysSvXuPYFL\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AiqD1iRR2rmlHkH8EqoYOWV\"}}"
   },
   {
    "account": "_blanc_beauty",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AsektJOTHidYYi4BkIFJ88r\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AMrFJ2b83wK-jujL8jCwQqg\"}}"
   },
   {
    "account": "seo.so.mom",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A4Nh67XSi10ZFWP4WfbVyO7\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AkMjxO1mxct8TzECprjpWIf\"}}"
   },
   {
    "account": "mimiwor",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A_ZtZpJFnYfUU6tb03M9yFZ\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AOFm_wffiND67ahkZPEeZrT\"}}"
   },
   {
    "account": "moms_english_official",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AozPcmiGEPr6Ncl9iY3AJ88\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AnKFQXudRw8-OIHEYgWRy0-\"}}"
   },
   {
    "account": "s2_saaaarang",
-   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Monday, 21-Dec-26 22:37:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AjFwAH0kn2UnrhIRnxwQSrC\"}}"
+   "error": "HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Sunday, 06-Dec-26 00:37:49 PST. The current time is Tuesday, 22-Dec-26 07:50:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ASp715OUXqoF1J1Hj0O95FP\"}}"
   }
  ]
 }
