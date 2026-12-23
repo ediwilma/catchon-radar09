@@ -1,17 +1,43 @@
 {
- "updated": "2026-12-22T15:52:31.236872+00:00",
+ "updated": "2026-12-23T19:02:21.683644+00:00",
  "items": [
   {
-   "name_ko": "맥도날드 치이카와 해피밀",
-   "name_zh": "麥當勞 Chiikawa 開心樂園餐玩具",
+   "name_ko": "칸쵸 초코호빵",
+   "name_zh": "Kancho巧克力紅豆麵包",
+   "brand": "롯데웰푸드",
+   "why_zh": "銷售爆紅，訂單暴增10倍，廠商緊急擴大生產",
+   "category": "food",
+   "keyword": "칸쵸 초코호빵",
+   "news": [
+    {
+     "title": "롯데웰푸드, 인기 폭발 ‘칸쵸 초코호빵’ 품절 대란...긴급 생산 확대 - 우먼타임스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yVFdwZnNCSUtUclI0MWNCZzhRV2Ftcmo1V1lhVlh4alpJamZuTVEybHJ5YU5CT21McG1TenlOcUo2X0c2N2hQRW9nalNpTDJJNWlyVkFfM0pWdDBxMGJYSkE5bTEtVm1XNWRaU3BOWVLSAXRBVV95cUxNYmNMY0VGZVZJOGdxNU1iSkpLTTVLUFkzZ19OMnNOX185OWNuQ19kTTAzell6UmYxZU5nSnlMZWI1SDZpeUxmQTRNMy1URnN0amJfZWJUVTFVVmZYblhScUpDcGRKWnQ4dGdvOXY4YWpZeWxZTQ?oc=5"
+    },
+    {
+     "title": "‘칸쵸 초코호빵’ 더 없나요?…품절 대란에 롯데웰푸드 ‘방긋’ - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85aTVLYnhYRlE5OThkcDA3Smt0ZE55YVlxRkttNWpNTUY2TVhCSFNsRWdkX0JySl9QeFgtbXBYV08wTGNaSW1sMzZOdXdjcjVPdDEtYkFR?oc=5"
+    },
+    {
+     "title": "롯데웰푸드 ‘칸쵸 초코호빵’, 품절 대란에 생산량 긴급 확대 - 글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3lfWnRWWHltWkE0bGZnNmd2ZVVRNndoS0REaEpfY0RScDlhZWtOT0hHMG5OUi1IZHBYWGRDcVQ4THlmZU9WLXZCajE3Y0lqcW9uT1A2dGhQY1Y0WG4wQW1RT0lSUGlfZjBKTEZRb2NJZTFQWEM1ZHA1Z1I5bVhLVGg0SDJ3NmNRRXRJ?oc=5"
+    },
+    {
+     "title": "롯데웰푸드, '칸쵸 초코호빵' 품절 대란…주문량 10배 폭주 - 비즈니스플러스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SNXFZYjMycmxDOXhXRFZ6SVU5cEplX0pCRmFyb01RQXpxczg1c29RVTlHOFVCRVNHZF8zZHdOVFZfRHNkOWdzalZybGRpZkNpa2J6NHM2VS1wQWU5aXZUNTlTOF9OWjBIaENwZUtlcw?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "치이카와 해피밀 굿즈",
+   "name_zh": "Chiikawa麥當勞快樂兒童餐玩具",
    "brand": "맥도날드",
-   "why_zh": "全國門市排隊 5 小時、限購 1 人 4 套，第二波一開賣就有黃牛轉賣，成為全民搶購話題。",
+   "why_zh": "全國缺貨，消費者排隊數小時搶購，出現轉售現象",
    "category": "kids",
    "keyword": "치이카와 해피밀",
    "news": [
     {
-     "title": "5시간 대기에 되팔이까지...맥도날드 치이카와 대란 [자막뉴스] - YTN",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKVGk5bVF2NU1zQ3lZNmFBWlF3TERJZndsTGZJU1V2Nmt3UndyQmxIcmwtX0l4dUhmdmhHeE5aMUthQjJ1ZnBWOV9SZmprU0pxX1Z6VmZKN3h6Vk1DR292NHd0Rl9pVW5ubUlzSDVyQ3oxaVd4Vmc?oc=5"
+     "title": "치이카와 장난감 동났다… 어른들까지 ‘품절 대란’ - 트루스데일리",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96SmlIeExxRTk0M2lhMHRwRTRyb1Jnc200Tk15cjc1XzRNUGxtaUllTFhOcklxazM2eWt5SmN4bGQ0MnpCWjYydmYzX3o2ZFU3eEZ1d2ZVVzBuOVFmQTNYZE8tb09KZDdxNmFUdW53?oc=5"
     },
     {
      "title": "빗속 새벽부터 줄섰다…‘1인 4세트’ 제한에도 맥도날드 품절 대란 - 이데일리",
@@ -22,74 +48,26 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVUFVdzNZUGk2X2dZUXF0SEdHRjZ4QTBVZE1ubE9aQzZDODNkUTdwV2N2ZmJFMmlKeU5Bc19vSkZwVk10NC1URm5yWkM2VDdKSkM5MUh3?oc=5"
     },
     {
-     "title": "맥도날드부터 고향사랑기부제까지… 전국에 ‘치이카와’ 열풍! - 조선일보",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUF5aG1KYjlFSjFSZTFTLVl0alEwQ2xhSHA2MnBnRGhvMUFpMDkyTENsRWFRc3RHa3NELWdwME5kdXduQVRiVmtQVGJHQTNqT3ozbmQyUVNIdy1uQ1BVaHlIM2pEYnhLZnI0NVRvbUk1Y014S3dyNldicXE1dWZ4c0pMNG9YSWxSb0JQYlpGVDZMU05E?oc=5"
+     "title": "5시간 대기에 되팔이까지...맥도날드 치이카와 대란 [자막뉴스] - YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ON2ZCQTZYZkVzVHg1SjRUeUh2NkdYdkRvZlZBaUVfb1pMOHpPYU9hT3puMEItTGxuWUpkaHVlWE1Kc1J3QU5GOWp5YWJoN05rSC0wZEk2REFzQTBnRFE?oc=5"
     }
    ]
   },
   {
-   "name_ko": "칸쵸 초코호빵",
-   "name_zh": "可可餅乾巧克力豆沙包（Kancho 巧克力熱包）",
-   "brand": "롯데웰푸드",
-   "why_zh": "訂單量暴增 10 倍，樂天緊急擴大生產，一度全面缺貨。",
-   "category": "food",
-   "keyword": "칸쵸 초코호빵",
-   "news": [
-    {
-     "title": "롯데웰푸드, 인기 폭발 ‘칸쵸 초코호빵’ 품절 대란...긴급 생산 확대 - 우먼타임스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yVFdwZnNCSUtUclI0MWNCZzhRV2Ftcmo1V1lhVlh4alpJamZuTVEybHJ5YU5CT21McG1TenlOcUo2X0c2N2hQRW9nalNpTDJJNWlyVkFfM0pWdDBxMGJYSkE5bTEtVm1XNWRaU3BOWVLSAXRBVV95cUxNYmNMY0VGZVZJOGdxNU1iSkpLTTVLUFkzZ19OMnNOX185OWNuQ19kTTAzell6UmYxZU5nSnlMZWI1SDZpeUxmQTRNMy1URnN0amJfZWJUVTFVVmZYblhScUpDcGRKWnQ4dGdvOXY4YWpZeWxZTQ?oc=5"
-    },
-    {
-     "title": "롯데웰푸드 ‘칸쵸 초코호빵’ 품절 대란 문량 10배 폭주 - 뉴스클레임",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RYXRTdVM2WmYxS25xRFVzdEJYQ3JSWTJPbGhnSGdXOFZ5NUJTNGx4dEdISTJZZk9DY01ReVItclM4aER4blNoeU5ORl9jeklaM2dXV0oyLVZKaEJhRlVraG9Vbmt4SF9qUHdMdHVoYlbSAXRBVV95cUxQTTFpazg3U3JUVWNpU093VS15TUNjM2JfNmVwQkk4LUNHWEY2ajNydWVFaC0wYWFadHZIYnV1YmhPdklGWkdWQ1YwMG1BNDFwb2toUzNSckZyYWx0U0w0SW9xZHlZODZ5bXprQllOODlhMkpMOA?oc=5"
-    },
-    {
-     "title": "롯데웰푸드, '칸쵸 초코호빵' 품절 대란…주문량 10배 폭주 - 비즈니스플러스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SNXFZYjMycmxDOXhXRFZ6SVU5cEplX0pCRmFyb01RQXpxczg1c29RVTlHOFVCRVNHZF8zZHdOVFZfRHNkOWdzalZybGRpZkNpa2J6NHM2VS1wQWU5aXZUNTlTOF9OWjBIaENwZUtlcw?oc=5"
-    },
-    {
-     "title": "'칸쵸 초코호빵' 주문 10배 몰려…롯데웰푸드 생산 확대 - 노컷뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pRGduYVZkc0RXUlNoajAzQUQtRGlfdWVETGNVdmFBNmlGMGZ3MHRjNTdyLVhUV3ZZZGEwSG5nRk45dEY5MUNOdV80encxd2RlRnhoajZSMWFpcC1ETElJX01R?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "로이드 손목시계 (김혜경 여사 착용)",
-   "name_zh": "Lloyd 手錶（金惠景女士同款）",
-   "brand": "로이드",
-   "why_zh": "因看起來像 7000 萬韓元的卡地亞、實際只要約 13 萬韓元而爆紅，全面售罄，預計明年 3 月補貨。",
-   "category": "fashion",
-   "keyword": "로이드 시계",
-   "news": [
-    {
-     "title": "까르띠에 아니고 10만원대 로이드…김혜경 여사 손목시계, 품절 대란 - 주간조선",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGa2xYVmVkNVgzYmF6UnQ2QzRqUzhGX0xmeHZGcmpIWmtZMEVJWUNENXdJRGdJZm9xTlBFbVpvRl85dWVlSEVLd3kwVmRhQUpnU05PNmdhelFOazBuZkFab1Ztb01TU01DeXpn?oc=5"
-    },
-    {
-     "title": "金여사 착용한 '까르띠에맛' 시계 품절대란… 내년 3월 재입고 - 대전일보",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YTZHZnAzMmg2cURSLTR5NWNiTHZ2TlZqZkVKZGEzNVRUZHJwclhZQlZnQVRDQno4VWktcmVnc05MNEpwa3gxS3ZJYXVoY1p3cnBISEdOWkFJblhrOXJKLXB1RUJOeTI5dXRVWXFSb9IBc0FVX3lxTE80XzRxZnItQVJJdm9VcU1NNHJoNG03dG5VOElhUWF1S3hMTGdTSThYNGdNN24yODZNcU9UamtXdU8tSkMwOXNfdnVKSUFFYmZ1d3FhTVN1cXZqUFRaWkY1SGhxV2VKTjlsYnFhNmVheFdSMDA?oc=5"
-    },
-    {
-     "title": "김혜경 로이드 시계 품절 대란...\"7,300만 원 까르띠에인 줄 알았는데\" - 내외일보",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55M2hsY3lPSmdVLUw3VjBUamlrY2dybnktSVVmUi1LOUlpLTZwRlI3MTQ0c2dLRXVyb0VkNDIxS0ZtaUlvVlR3dHZ2cnBJcURvNWxtWEdqVXBsbk14ZVNEV01OWm01X25SM1FqNVBvMA?oc=5"
-    },
-    {
-     "title": "까르띠에인 줄… 김혜경 여사가 찬 국산 손목시계 '품절 대란' - 한국일보",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GclVaRDc3TFJWRHV4MGtBa0IxTE40dXZ5amEycGFMTURfbXFPaldudVdPN2ltMTJuTDZZT3hoQ3dZUmp1WDh6MzlFN3VUTkFkM1oycFEtN3NQZGwyV3JVWmpLNTZnRnIyRFFNbWlB0gFzQVVfeXFMUGtNQWxvVloyWG5IQXBjX1R4T0Vqc1JWM2JSTVRZNXhwRkNQbDliUlcyUnJ3RW1RV2hzOERlc3paZGljNlVaa1NWUlB4dHNyUWNoVm5rN1VXMzFyalZMNFpVQ3VGV3Q1WVVRVmJQVWxpeW9fTQ?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "다이소 5000원 패딩 조끼·손난로",
-   "name_zh": "大創 5000 韓元羽絨背心／暖手寶",
+   "name_ko": "다이소 5000원 패딩 조끼",
+   "name_zh": "Daiso 5000韓元羽絨背心",
    "brand": "다이소",
-   "why_zh": "平價羽絨背心一上架就缺貨，大創新品接連售罄。",
+   "why_zh": "廉價高品質，開賣即缺貨，消費者排隊搶購",
    "category": "fashion",
-   "keyword": "다이소 패딩조끼",
+   "keyword": "다이소 패딩 조끼",
    "news": [
     {
      "title": "패딩 조끼가 단돈 5000원이라니…다이소 내놓자 '품절 대란' - 한국경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcjEtSnVMR1hEdFdZWHhwWU1BTUNCUnlLYjZDTERtUnhFeVR0cDM0cTNPNXl6N0FROFBkUlpvaHdDRDBneFZwR0JiUVpvOFVjWU9hZ2REMlBQUQ?oc=5"
+    },
+    {
+     "title": "겨울철 자기 전에 딱...다이소가 5000원에 출시한 신상, 벌써 품절 떴다 - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54ald0ZGFScm8xajRhcXVvTTJhTUJQNEdxQk5yNV9KdVptcDdPTE9oRUxySDJPVUFiR1VBTjE0c3VpX0pJbDRmeENrX0tMSGE4WVRwOV93?oc=5"
     },
     {
      "title": "나오는 족족 품절되더니…다이소의 무서운 '5000원 반란' [권용훈의 트렌드워치] - 한국경제",
@@ -98,20 +76,42 @@
     {
      "title": "손으로 돌릴 필요 없다…나오자마자 품절 뜬 5000원짜리 다이소 신상 - 위키트리",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbGg5UmRjOENXVHF0TWwxQ005RnhsUmk1UkQ3MFBXeFVBTFBzLTNlcF9BY1JNUW1hRjlUY3RvM2dETlIyZHMtdGtDWDlWcmRmYjVoS0N3?oc=5"
-    },
-    {
-     "title": "이게 어떻게 5000원… 다이소가 작심하고 내놓은 ‘12월 신상’ - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjlVS3lUNkN0dzIxRmszTnE1TzBKckN6V3h3TEVTcHRtMzNLN3lhaUhwc05QWGR0VFlCQTF6bnM4SjVranU0X3ozSHlydEFVaXJpbFJuVDNxOGp1dlI3cmE3Z0hkQU1HNXZxZnUxMjdKemlIdG54SGhUYmpvRGJIeFJ3cS14dzFNaGJueTZJN3p0SDJtQmtUZE50NnBEYnEwemUxbEN3?oc=5"
     }
    ]
   },
   {
-   "name_ko": "다이소 1000원 품절템",
-   "name_zh": "大創 1000 韓元缺貨神物",
+   "name_ko": "안성탕면",
+   "name_zh": "安城湯麵",
+   "brand": "농심",
+   "why_zh": "在台灣超市缺貨，引發話題，銷售火爆",
+   "category": "food",
+   "keyword": "안성탕면",
+   "news": [
+    {
+     "title": "“안성탕면에 대체 뭘 넣었길래?”…대만 마트서 품절 대란까지 부른 ‘이것’의 정체 - 데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00VVo2ZWJMSlc4aEo3dHdSWjRFOE9PdDZHY0lfRlRFbEpRRXRDSEtqbm8tN1ZvY3JtYVQ0RGhXLS1JRUxBSjVRd1lIUml0djJFc3RhR1RFU05FVmcwc3pWWVBaNkJCNmFIVGhsakZ3?oc=5"
+    },
+    {
+     "title": "농심, 냉동김밥 사업 저울질 … '미국 품절대란' 업체에 투자 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NczczUk92ZDhLc3ZxaFR1QjRIVTNtbW9tcVBqdjlVazJPNklBNlBzOUtHam1KdlJkODk4MjFKMFZNMDBFYklnRFIwTGR2VDZ4TUp6Ymt3?oc=5"
+    },
+    {
+     "title": "CJ·풀무원 ‘자동화·현지화’로 질주할 때…농심은 자본잠식 ‘올곧’에 150억짜리 ‘김밥 복권’ 긁었다 - 뉴스퀘스트",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfcnNTZDVwbFFHQXFTRmhtY2EzRjNfLXBoc295ajgwRWVrb1Z0V0w3eEpjbkxoak1HMUNaZUNhS0s1bzFQS0V5SmVkVGVDaUY4Y1RVMm5qLXA0MDVneERvcGtteHdDbnNTXzJEaWhmbw?oc=5"
+    },
+    {
+     "title": "[단독] 농심, 미국서 ‘냉동김밥’ 판 키운다…매출 81억 회사에 150억 투자 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzb0RybUxlbDBzY1NoOWt6WlV2RC1nQ0FsYWJhUlB2NmNHUXRKRGNWWUhfeFNpdjNDZW95NkJWU2Iya2JBRGlfQm5ENGtkSy1RUTg3TmRB?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "다이소 1000원 전동 청소솔",
+   "name_zh": "Daiso 1000韓元電動清潔刷",
    "brand": "다이소",
-   "why_zh": "1000 韓元商品用過就回不去，一度缺貨買不到；清潔小物也反覆斷貨。",
+   "why_zh": "廉價實用，反覆缺貨，消費者爭相購買",
    "category": "living",
-   "keyword": "다이소 품절템",
+   "keyword": "다이소 청소솔",
    "news": [
     {
      "title": "이게 터지네…다이소 품절대란 일으킨 단돈 1000원짜리 ‘제품’ 정체 - 위키트리",
@@ -126,66 +126,52 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXSXY3SXpmYUxFSUhnQkQ4Q2loSGE1SHhiWGgzaHU0RWdxcWlqcnE2V2xlOUdYcDBvc2N4OVFQSHNzRGc3UUFjV1d2VS1BNW5Ha3NwR1ln?oc=5"
     },
     {
-     "title": "다이소 1000~3000원 청소템 품절 반복… 품번으로 재고 조회·200원 픽업 방법 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaUzRTLU41WUtwSFBjYXFacDhPVXZlNjFSNE8zOE9GV2oxM2tIS0JTVUl0eHpmbXZrekFjNnExRi12TUIzNEZNQTR4QXpJRUc3aDQ3MVI1SGJYX2RrLVQyRUk1X29DQm96WHJN?oc=5"
+     "title": "벌써 입소문 났다?…다이소서 놓치면 손해인 '신제품' - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hYkNna0lnQTM1NVpPYmMxV0dtZS0tZS16OV80U2xfWjV2Y05Qc0RYbWlFcHhjYVEweHA0Vy02SUZmV2dRNWlfRHd5ZERrdmpFSVYzME9n?oc=5"
     }
    ]
   },
   {
-   "name_ko": "말랑이·스퀴시 장난감",
-   "name_zh": "捏捏樂／Squishy 減壓玩具",
-   "brand": "다이소",
-   "why_zh": "聖誕節禮物需求暴增，引發搶購與缺貨，大創也傳出庫存告急。",
-   "category": "kids",
-   "keyword": "말랑이 스퀴시",
+   "name_ko": "로이드 시계",
+   "name_zh": "Lloyd手錶",
+   "brand": "로이드",
+   "why_zh": "金喜慶夫人配戴引發關注，全國缺貨",
+   "category": "fashion",
+   "keyword": "로이드 시계",
    "news": [
     {
-     "title": "“노 재팬한다며, 어이없다” 한국서 품절 대란 일어나자…日 누리꾼들이 비꼰 ‘장난감 오픈런’ - 서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoOERHdFZhLTM1TmNLN3VBUmRkZ1NXZjVPSWMwQXdxekR0c01ldXFuV3RwcFk2cFN4SFp2d25aNzBFYVJDYzlXRlh1UDJieFEzU3fSAVNBVV95cUxNTWF4YmhsSmRmZ21XSllPWjBlRk0xWUk3WmFRb3NvTWppUFQ2bEUyZUF1UDhLUDlMQWRLVERYczFCX1BBSGd3RTBDdVl6Q2I4SGZvSQ?oc=5"
+     "title": "金여사 착용한 '까르띠에맛' 시계 품절대란… 내년 3월 재입고 - 대전일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YTZHZnAzMmg2cURSLTR5NWNiTHZ2TlZqZkVKZGEzNVRUZHJwclhZQlZnQVRDQno4VWktcmVnc05MNEpwa3gxS3ZJYXVoY1p3cnBISEdOWkFJblhrOXJKLXB1RUJOeTI5dXRVWXFSb9IBc0FVX3lxTE80XzRxZnItQVJJdm9VcU1NNHJoNG03dG5VOElhUWF1S3hMTGdTSThYNGdNN24yODZNcU9UamtXdU8tSkMwOXNfdnVKSUFFYmZ1d3FhTVN1cXZqUFRaWkY1SGhxV2VKTjlsYnFhNmVheFdSMDA?oc=5"
     },
     {
-     "title": "크리스마스 선물로 품절 대란…말랑이 장난감에 구매 경쟁까지 - 라디오코리아",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jVVZ2M2tMUldkaWo5aERYMWxzdkhIQzhEMHQwYnpieVBLZG55QU9STlh5TEtMcTFpVHMxbzdoSmFnbnB0NzAyMHlOYTlqM3otM0gxMWhNN05MbzROM2IwNTFfbXo?oc=5"
+     "title": "김혜경 로이드 시계 품절 대란...\"7,300만 원 까르띠에인 줄 알았는데\" - 내외일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55M2hsY3lPSmdVLUw3VjBUamlrY2dybnktSVVmUi1LOUlpLTZwRlI3MTQ0c2dLRXVyb0VkNDIxS0ZtaUlvVlR3dHZ2cnBJcURvNWxtWEdqVXBsbk14ZVNEV01OWm01X25SM1FqNVBvMA?oc=5"
     },
     {
-     "title": "말랑이·스퀴시 크리스마스 품절 대란…다이소 재고 확인과 KC인증 체크법 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zejI2LWJMTlU0S2NLbGNrdUVmbUhaXzlpY19saGpLQjM1b1Y4QmhwaDM2eEhqM3BKSWdPM1pCTnRQeG9hTHRTajN4OXRVQnlrWTV0Q1BNZWxiSzBQekZWU01URU1FRnotUy04?oc=5"
+     "title": "까르띠에인 줄… 김혜경 여사가 찬 국산 손목시계 '품절 대란' - 한국일보",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GclVaRDc3TFJWRHV4MGtBa0IxTE40dXZ5amEycGFMTURfbXFPaldudVdPN2ltMTJuTDZZT3hoQ3dZUmp1WDh6MzlFN3VUTkFkM1oycFEtN3NQZGwyV3JVWmpLNTZnRnIyRFFNbWlB0gFzQVVfeXFMUGtNQWxvVloyWG5IQXBjX1R4T0Vqc1JWM2JSTVRZNXhwRkNQbDliUlcyUnJ3RW1RV2hzOERlc3paZGljNlVaa1NWUlB4dHNyUWNoVm5rN1VXMzFyalZMNFpVQ3VGV3Q1WVVRVmJQVWxpeW9fTQ?oc=5"
+    },
+    {
+     "title": "\"까르띠에맛 시계 어디 없나\"…2030 손목에 돌아온 클래식 시계 [잘파템 연구소] - 데일리안",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUlg0aXRGeWVtaGJGX2FPWkFtaTdlU01WREtLRE8teDhBOUtMRW45R0M3dDAzY0hGMHVtOGRJQ1FtR1ktSG9CWklNLTB4a0oxNUczU3R4Rzg0blNCRWQ1TDU4T0xHMVhRZlc2ODNxTXVUd0szaG1JN2hQWnh1cmVmcFpuNzdIcDIwRUVOZFhCRnhsZktHX2JseER4ZWtaUkRLWXNBSUNIVzg0ZklUZ1VoXzhPWThuTS1vTF9VMWxyNkRzNldNc0dJbVptbWJOX0h2YVlhN1VUWW8xcDUxclhlOTFOblFPN0M3RVlRY2g2dDBWRmZfOG5fZw?oc=5"
     }
    ]
   },
   {
-   "name_ko": "맥도날드·스타벅스 협업 굿즈 / 스타벅스 겨울 e-프리퀀시",
-   "name_zh": "麥當勞／星巴克聯名周邊與冬季集點贈品",
-   "brand": "스타벅스",
-   "why_zh": "聯名周邊與集點贈品售罄，杯子被加價 5 倍轉賣（2 萬韓元買進、10 萬韓元賣出）。",
-   "category": "living",
-   "keyword": "스타벅스 프리퀀시",
-   "news": [
-    {
-     "title": "맥도날드·스타벅스 협업 굿즈 품절…유통가 팬덤 마케팅 확산 - 자본시장뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lNnJzUGRsNlpBU2dpSkJfUjZwWDF6blVSUUFJNU43cmNLU2VNaE41UHBIVXJFZjJObW1kMURLOGVQekYxQ2lWbU9UOWlzUEwyZTNvb3N6Z2lxY2l5MFJJNFZDdUVLMWVw?oc=5"
-    },
-    {
-     "title": "“완전히 실물 깡패다”…‘이 컵’이 얼마나 예쁘면 2만원에 사서 10만원에 되판다 - 헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRSTFTOUlZZzlRZGRJNkRFWXJMZk5HbmpkNkJFZDdaTldKcTV6NnJmZzNsUy1PNzVXS0xTRDRDaUlDOXV3Uk9IOE1JVVcyRzF0QWQzUGx3?oc=5"
-    },
-    {
-     "title": "12월 31일 마감, 품절이면 쿠폰 3장… 스타벅스 겨울 e-프리퀀시 취소 대기 예약법 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82U1NmUFV1S2FrSlBWQzN3WDR3WFFCR0Zsa1Nidm52NUFIUDBIU1dORTFOZ091VmhkemwxQUtmNTM2YnJSWmpOT0pUSkNETzBfOHYzbjhSVVpZRzd2SS1qQW5jTkRZS0pZZHpJ?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "세븐일레븐 딸기머랭롤",
-   "name_zh": "7-ELEVEN 草莓蛋白霜捲",
-   "brand": "세븐일레븐",
-   "why_zh": "繼 Dujjonku（杜拜Q餅）、奶油麻糬之後的新一波 SNS 熱門甜點，便利商店 4900 韓元新上市。",
+   "name_ko": "딸기머랭롤",
+   "name_zh": "草莓蛋白霜卷",
+   "brand": "세븐일레븐·CU",
+   "why_zh": "便利商店新品4900韓元，成為SNS熱話，銷售火爆",
    "category": "food",
    "keyword": "딸기머랭롤",
    "news": [
     {
+     "title": "백화점 1만원대 ‘머랭롤’ 오픈런…CU·세븐일레븐 4900원 신상 출시 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TVy1RYXdVaTd2aDBObm9UVDRRNFVPUWNlYlNRZlF3NmVIMEJfOVpOLVh5dGRzbGI2XzF1d1EyQ19heFQ1T3FUYjFMRThINGoxYWUxdFUyZ25uNXpRbjl4ZWgtUHhyYThxWjNz?oc=5"
+    },
+    {
      "title": "두쫀쿠·버터떡 다음은?…편의점에 등장한 4900원 ‘머랭롤’ - 세계일보",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1cExTRmN5WV9fS3RpQ0lCTHQ4NmY0aExqNmlyQXNtVlZqWlRYeExzS0NhMUMwMno0VWVYVW92UFdNVERJaXZNdkZPeFlCMGc1?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50Q1pCbkpHN1ZfaFVRdFNvR2RzaDRzT3BlVXVqQ0hDNEttZk1RUGQ1bnZ2cTJQOG5vU2Q0Q0g2RDBzYWVaRTV2QzljVVUwa1Y4VlhkN2haWTQ?oc=5"
     },
     {
      "title": "[포토] 세븐일레븐, SNS 화제 디저트 '딸기머랭롤' 선보인다 - 파이낸스투데이",
@@ -198,28 +184,100 @@
    ]
   },
   {
-   "name_ko": "롯데리아 리아 불고기 레드·리아 두툼새우",
-   "name_zh": "樂天利漢堡 Ria 韓式烤肉紅醬堡／厚蝦堡",
-   "brand": "롯데리아",
-   "why_zh": "曾經缺貨的人氣漢堡因顧客要求限量再上市，並升級口味品質。",
+   "name_ko": "성심당 딸기시루",
+   "name_zh": "Sungsimdang草莓蛋糕",
+   "brand": "성심당",
+   "why_zh": "台灣話題商品，消費者排隊搶購，引發國際關注",
    "category": "food",
-   "keyword": "롯데리아 리아 불고기",
+   "keyword": "성심당 딸기시루",
    "news": [
     {
-     "title": "‘품절대란’ 롯데리아 인기 그 버거 재출시…‘맛 품질 업그레이드’ - ER 이코노믹리뷰",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FMFBodDJjMkNPdl9qNlJGbEJfcTl1WjBkQ2EwYmZqYURwZ3FhYXp1cUxWcHF6ZmRzV21Ldl9xSDRIUGI4TmxrRTluQjhucUNSaE5EZk9sV3hOVmpvM094U0w4d0h0cV9PUkJwZA?oc=5"
+     "title": "5만원짜리 사는데 수수료가 15만원?…“성심당 케이크 뭔데” 대만도 관심 - 전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1a2U4S2tvVnl1dGhfMUkzdnI2QW5CVWV4ektyUmtLZUQ2YjRZUkNSSHBudi1Sa0VITk12QTBUaXZQMmdROTBnWHoxZ0p1Zw?oc=5"
     },
     {
-     "title": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 고객 요청에 한정 재출시 - 굿데일리",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fZ0hPYTRxNG5GX3ZtejFPa1MxOEpRWVB3VWJDemMzNnNVUkY0aW12dVliZDVmOEhocndEN3RuMTdjbXQ4MEtjTHkyZFZuU0R1MnYzMjhkUEpyY01MODcwb2dmeUJKdklvVDVWQU9YelBndUVh?oc=5"
+     "title": "‘대전의 엔비디아’ 성심당…대만 언론도 주목한 딸기시루의 위력 - 주간조선",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94enl0UHBERGlPcXAtUjlFOEdKb0gxMkNoNGs1WDc3WTU5ZDhSMldPcFhES29JMnEydUhvMTlESGt0c2k5QmVGVmFjeGpHcGF2WnJYOG9NNEw0ZmQtNTNPUGZnME1RTnRMVXMw?oc=5"
+    },
+    {
+     "title": "\"5만원인데 수수료 15만원\"…'성심당' 열풍에 대만도 놀랐다 - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UWms1TlRBR3VUc2hPSzd2M1VhM3JsUEQyYWU2RFJNOTFORFdEMlVZVlpQSTkxZmdfN3N1ZkZsbFhXTlhFUm5fZDExY3BERzItQ0VKUFM5ellPdw?oc=5"
+    },
+    {
+     "title": "“대전의 엔비디아”…대만도 주목한 성심당 ‘딸기시루’ 열풍 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjMjVzWG53UWZHYllNWjh5c1d0S1NqNXh6QU54ZVdvQVJCcEdSYzBGQVBPZzNiQUJZdzZCZHJQaTdZaW1Ianp2aXVwVHNheVpvbFBUOXFKSi1xSDZUY2xxWF9hNlNBRUU0?oc=5"
     }
    ]
   },
   {
-   "name_ko": "티르티르 선 바운시 글로우 립밤 SPF30",
-   "name_zh": "TIRTIR 防曬光澤潤唇膏 SPF30",
+   "name_ko": "뚜레쥬르 첫눈에 반했곰 케이크",
+   "name_zh": "Tous les Jours一見鍾情熊熊蛋糕",
+   "brand": "뚜레쥬르",
+   "why_zh": "聖誕限定款，預約火爆，現場銷售快速完售",
+   "category": "food",
+   "keyword": "뚜레쥬르 곰 케이크",
+   "news": [
+    {
+     "title": "뚜레쥬르 ‘첫눈에 반했곰’ 사전예약 1위…‘짠! 눈사람’ 기프티콘 2000원 추가금 논란 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RSHBvYWJIVHpIVDJEeXRZaHJGNUtVd2RlS2NDcHp5VTA5ZjZBWEhBUXhNSmxsZHZYbzNOTlZQU0dWS3JvTEpPdjJLSDMtUjV4a3MxNXBvMEtwRUdrRjNJdDF1T0padXRaSG5J?oc=5"
+    },
+    {
+     "title": "22일 마감·선착순 최대 50%… 파리바게뜨·뚜레쥬르 크리스마스 케이크 할인 방법 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51TFZKVHM2VlNkZnNwbG9POGE1Q3o5RGhOSHdiRk1SMTd4VVZhckFnUkl5cFE2TklJZ0d6MndrYUk3cGppX2ZVc3g1WXI1WFZFUnFJU1VQNFVudUVSbHZYSnBCYVUzalZXelhZ?oc=5"
+    },
+    {
+     "title": "뚜레쥬르 곰 케이크 예약 선두…투썸은 ‘스초생’ 1위 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpSnZaU0ZpUjVadkpmYWg3TlB3R3M3UHhKaU9xUTB0Zm1NRGw3T3IzemZLZzVUSXZyWEwxdGx1dWxEbEctMy1PT3JlS3ZmM0RxSVNHakJ4OTFiOW5Yamh5ZF9YT25uTlhSNGtV?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "헬로키티 티라미수",
+   "name_zh": "Hello Kitty提拉米蘇",
+   "brand": "세븐일레븐",
+   "why_zh": "預約2萬個完售，聯名款熱銷",
+   "category": "food",
+   "keyword": "헬로키티 티라미수",
+   "news": [
+    {
+     "title": "세븐일레븐 헬로키티 티라미수 예약분 2만개 완판…현장 판매 중 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSi1FSDh3OVhXN0RmSllPa3JacXoycXZhNXJxdVhmUVMwUFEzcUtybERVQjFydWkzQWhDajBkYi11WnNQVEVOQkdpTlJ5YWJTNm9jNV9xMEVobmRUbmhhMmlPMUdJM055U19z?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "헬로키티 다이어리",
+   "name_zh": "Hello Kitty日記本",
+   "brand": "세븐일레븐",
+   "why_zh": "一週內售出6萬個，第二次補貨推出",
+   "category": "living",
+   "keyword": "헬로키티 다이어리",
+   "news": [
+    {
+     "title": "일주일 만에 6만 개 완판, 세븐일레븐 헬로키티 다이어리 23일 2차 출시 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Sk80cllhd3NNN05iTTc2MTFHZnVweWM3cG1ndUVDS05uUkRRV1JpNnEyaEdvU3d3TTRrUzdtVkp2Zy1zZ1NNZmJBNkhoU29HandfRnh6TmFXQTV4eUU4ZVNjM05NeUhFMzZV?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "다이소 5000원 손난로",
+   "name_zh": "Daiso 5000韓元暖手寶",
+   "brand": "다이소",
+   "why_zh": "冬季必備品，開賣即缺貨",
+   "category": "living",
+   "keyword": "다이소 손난로",
+   "news": [
+    {
+     "title": "다이소몰 품절돼도 살 수 있다… 5,000원 패딩 조끼·손난로 품번과 재고 확인법 - www.diarypoint.com",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SNl9xa0JCR3AyekZ0ejdXOVlGNWwxLWN2eUIzYnI1VEoyNjRsWUh5QXZELWhZdTZvZnZkSkdnLXp3cFVXMlNJWTNoeFhqYzYtck1xdXNUcHlUZktfNTNDc0dJVGU4TmNMb1Yw?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "티르티르 립밤",
+   "name_zh": "Tirtirir唇膏",
    "brand": "티르티르",
-   "why_zh": "在美國 Ulta 賣到缺貨的商品，正式在韓國上市，新增 2 色共 6 色。",
+   "why_zh": "美國品牌國內上陸新品，含紫外線防護功能",
    "category": "beauty",
    "keyword": "티르티르 립밤",
    "news": [
@@ -230,80 +288,46 @@
     {
      "title": "신규 색상 2종 더한 6색 구성…티르티르, 자외선 차단 기능 담은 립밤 국내 선보여 - 위키트리",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42Z0RRQ0tQbFRiT1RPMU9FUEQ3Sm80ZHJiU3l0T2RkRjUzcjVvN2loS1B1UU00dUVGUEVpUjg0R2lGSEdfV3dFYlhXcEwwRUxROUplbmlR?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "모다모다 블랙샴푸10",
+   "name_zh": "Modamoda黑色洗髮精10",
+   "brand": "모다모다",
+   "why_zh": "12月올영세일銷售爆增200%，產品缺貨",
+   "category": "beauty",
+   "keyword": "모다모다 블랙샴푸",
+   "news": [
+    {
+     "title": "블랙샴푸10 품절에도 브랜드 매출 절반 이상…모다모다, 12월 올영세일 매출 200% 증가 - 뉴스탭",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BZVcycmR4UzlPR3JNRTU1RU1fSW1URUd5RC1QRkxCckd5VHMwVzRJa1RfTVYyZFVYNEg3cTB1RTJSUkl4bGM5TnR0Y1J2Z2tTZWdFdmg3Q0RSdXRyRjk2ZjFRQUREc2xIcFVrdg?oc=5"
     },
     {
-     "title": "티르티르, ‘선 바운시 글로우 립밤 SPF30’ 국내 출시 - 장업신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvR1Y4ckxXY3BvOE56aDdaQmJTQTdwMkl1R3hyV3VNdVBubWdDSThNQ0RxQkUzSkRIYmV0Y3JxVzF4bmFGeFpLWW9kZmhiSmFuMk5yWkM2Yjl2LV8weUVlOUFYVGQ2Vjdj?oc=5"
+     "title": "모다모다, 12월 올영세일 매출,직전 행사 대비 200% 증가 - 한국섬유신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmbkMwSEVidDB5ck9pcDBmTGVYVV95RUE4VmZ2R25KUHU4VlRrMjI2NThsOTlHOENzQTVGMEFXQXZtWllfM29DOWwzMThoYll0d052V2hSRjN2Z0RxMkd1bEdnMnplR1N0?oc=5"
+    },
+    {
+     "title": "모다모다, 12월 올영세일 매출 200% 증가.. '블랙샴푸10' 품절 행렬 - ACROFAN",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LYU4weXZfYzU1SFVzZExEY2RkTnN0dGExZ0RlcFdTckQ0cndGV0VqVFdhOUFJQ29ZVzZrS19XTmFHY2U0bXJMa3k5TGdWRUF2VXF2UDNxeTVuZ2c?oc=5"
+    },
+    {
+     "title": "모다모다, 12월 올영세일 매출 200% 증가 - 코스모닝",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxcjlCMzF0RkdSVlZ3TFFCSHJoV0RYODU3SXowNU5yUVY5bWhGVzR6TWYyWW1PS2xaU3dweHQ4ZzR1czZWNVVMODFucGNGcVMxaHlxRG1CN29BQmVGYWFDSkM4QQ?oc=5"
     }
    ]
   },
   {
    "name_ko": "스타벅스 리치 밀크 카페 라떼",
-   "name_zh": "星巴克濃郁牛奶拿鐵",
+   "name_zh": "星巴克濃郁牛奶咖啡拿鐵",
    "brand": "스타벅스",
-   "why_zh": "韓國限定新品，3 天賣出 15 萬杯。",
+   "why_zh": "韓國獨家推出，3天銷售15萬杯",
    "category": "food",
-   "keyword": "스타벅스 리치 밀크 카페 라떼",
+   "keyword": "스타벅스 카페라떼",
    "news": [
     {
      "title": "스타벅스 '리치 밀크 카페 라떼' 3일 만에 15만잔 돌파…한국 단독 출시 - Dosya Haber",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5reW1XaEp0VXNiRjZIR2JQMVVDb2FkblAtZFczRHZCRktmOUtvSlhGaWJveEUyZmF6aHhneTA4MWVuaDdYZlB5U2N1QkNLSmNnajY4LXk0VDg4S3dOdVdQSnV3aWJBbUE?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "성심당 딸기시루",
-   "name_zh": "成心堂草莓蛋糕（Sirul）",
-   "brand": "성심당",
-   "why_zh": "聖誕期間搶購激烈，代購費高達 15 萬韓元而引發爭議，成心堂禁止代購。",
-   "category": "food",
-   "keyword": "성심당 딸기시루",
-   "news": [
-    {
-     "title": "대행료만 15만원 논란… 성심당 딸기시루 구매대행 금지 이유와 21·23일 가격 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NOFAyODZ3UG02RXl1MzVZa0huT1pMM1FyZzZKcU5vUXUxS3oxbXQzdVdjbm9PR0FhWWlKTFhRVldPQlRkMDl5UnZUOVJOSkNzVk53LVdFMXZGTjgxVnhxaW5ncjgtMFlwcjEw?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "뚜레쥬르 첫눈에 반했곰 케이크",
-   "name_zh": "多樂之日 初雪熊蛋糕",
-   "brand": "뚜레쥬르",
-   "why_zh": "預購人氣第一，同時因雪人兌換券加價 2000 韓元引發討論。",
-   "category": "food",
-   "keyword": "뚜레쥬르 첫눈에 반했곰",
-   "news": [
-    {
-     "title": "뚜레쥬르 ‘첫눈에 반했곰’ 사전예약 1위…‘짠! 눈사람’ 기프티콘 2000원 추가금 논란 - www.diarypoint.com",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RSHBvYWJIVHpIVDJEeXRZaHJGNUtVd2RlS2NDcHp5VTA5ZjZBWEhBUXhNSmxsZHZYbzNOTlZQU0dWS3JvTEpPdjJLSDMtUjV4a3MxNXBvMEtwRUdrRjNJdDF1T0padXRaSG5J?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "래코드×서도호 한정판 재킷",
-   "name_zh": "Re;code × 徐道獲 限量外套",
-   "brand": "래코드",
-   "why_zh": "限量 21 件全數售罄，工作外套將補貨並於明年推出第二波。",
-   "category": "fashion",
-   "keyword": "래코드 서도호",
-   "news": [
-    {
-     "title": "래코드×서도호 한정판 재킷 21점 완판…워크 재킷 리오더·내년 2차 출시 - www.diarypoint.com",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwUkdrUVNNTzVfdWh6N0tmb2lxMTZ4NHFzSm9id1d4RExmWk01aVZlY2g2dzFEQlRyaUZucEt3dVR3b1BDeVVxX1FSdVRlNDlQNU1jV3RhVWxlLUpIaFdGblEtbmRvb1pLQ2Nz?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "차판다 첫눈 캔디사과",
-   "name_zh": "茶百道（Chapanda）初雪糖蘋果",
-   "brand": "차판다",
-   "why_zh": "在微博瀏覽量達 1.1 億次，成為社群話題。",
-   "category": "food",
-   "keyword": "차판다 캔디사과",
-   "news": [
-    {
-     "title": "차판다 ‘첫눈 캔디사과’ 웨이보 조회 1억 1,000만 회…노동 강도 논쟁으로 번졌다 - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55NmYtcHpZV1huREVhUFo4VGVpRV9yVE91cVRTSl9RVFFOQVUzUEROWUl3NFpyZHpnOTZVY1d0akYzSmdDWHcxSkJMdjN0b0lNNUFTeWxn?oc=5"
     }
    ]
   }
