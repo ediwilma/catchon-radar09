@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T18:59:39.181040+00:00",
+ "updated": "2026-12-29T21:11:59.314867+00:00",
  "items": [
   {
-   "name_ko": "허니버터칩 청양트러플맛",
-   "name_zh": "蜂蜜奶油薯片 青陽松露口味",
-   "brand": "海太製果",
-   "why_zh": "12年後重新上市，一個月銷售200萬包，全國便利商店缺貨",
+   "name_ko": "해태 허니버터칩 청양트러플맛",
+   "name_zh": "海太蜂蜜奶油洋芋片 青陽松露風味",
+   "brand": "해태제과",
+   "why_zh": "睽違12年再度掀起缺貨潮，一個月賣出超過200萬包，銷量甚至超越原味紀錄，便利商店需靠庫存App查詢。",
    "category": "food",
    "keyword": "허니버터칩 청양트러플",
    "news": [
@@ -29,9 +29,9 @@
   },
   {
    "name_ko": "칸쵸 초코호빵",
-   "name_zh": "Cancho 巧克力熱狗麵包",
-   "brand": "樂天Wellfood",
-   "why_zh": "新品上市引發全國缺貨，生產線緊急擴大，客製化商品訂單爆增",
+   "name_zh": "CANCHO 巧克力豆沙包風味餅乾",
+   "brand": "롯데웰푸드",
+   "why_zh": "上市兩週就缺貨大亂，樂天緊急擴大生產仍一包難求，是冬季話題零食。",
    "category": "food",
    "keyword": "칸쵸 초코호빵",
    "news": [
@@ -44,8 +44,8 @@
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3lfWnRWWHltWkE0bGZnNmd2ZVVRNndoS0REaEpfY0RScDlhZWtOT0hHMG5OUi1IZHBYWGRDcVQ4THlmZU9WLXZCajE3Y0lqcW9uT1A2dGhQY1Y0WG4wQW1RT0lSUGlfZjBKTEZRb2NJZTFQWEM1ZHA1Z1I5bVhLVGg0SDJ3NmNRRXRJ?oc=5"
     },
     {
-     "title": "내 이름 새긴 '칸쵸 초코호빵' 대박…300상자 찍다 3000상자 '주문 폭증' - 아시아경제",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YRnpVOFpTVUpkNXBJeVNtMkN4MjlBZXpadkVGSW5FdjZCdG94VUthS1Z1SkxpbTUwVmdWa1N0SkVZYldZTXA5WjV0bmdocF9lYnAyRElHQlpWZkg5Z2xFSQ?oc=5"
+     "title": "추운 겨울에 딱이다…출시 2주 만에 ‘품절대란’ 터진 한국 간식 정체 - 위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nNTdfclp2VG5PWmdCaHN4SUNDX0FpQ2M1cFdEaGZqZzFXcjRoV1FyMmdOZzlqcmd5UGdFTllDSVp3TV9mYnAyV2VKS3ZRY0FpZEI2VHBR?oc=5"
     },
     {
      "title": "황치즈부터 칸쵸 호빵까지…2026년 제과 시장 달군 품절 대란 - Dosya Haber",
@@ -54,17 +54,31 @@
    ]
   },
   {
-   "name_ko": "안성탕면",
-   "name_zh": "安城湯麵",
-   "brand": "農心",
-   "why_zh": "在台灣爆紅，搭配竹筍罐頭引發品質討論，台灣超市通조림缺貨",
+   "name_ko": "다이소 5000원 패딩조끼",
+   "name_zh": "大創 5000韓元羽絨背心",
+   "brand": "다이소",
+   "why_zh": "CP值超高，上市僅6天線上就售完，成為缺貨熱門商品。",
+   "category": "fashion",
+   "keyword": "다이소 패딩조끼",
+   "news": [
+    {
+     "title": "“5000원에 이 정도?”…‘품절대란’ 다이소 패딩조끼 입어보니[득템기] - 이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNEp5OWV1ZmdQTUhRWHZkalR6YWVXc0hsZ0Jybm1jNHdIbjRiRUhSQ1p0SS1vNUdhVlFqQzFzU2Nvd0Fja0tZd2dXbXc0TVNFV2hqaDZlUWtrUFo5WWFpUUJvaWYxWHViQW5EbnZDcU5EaEZDbl9LLUdvUWlxWTA0bQ?oc=5"
+    },
+    {
+     "title": "다이소 5000원 패딩 베스트, 출시 6일 만에 온라인 품절 - 재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83WFdRU3dBRmxodndOU0syYXdqQmdoVGU4aTFMMTEtRG4zOElGRWFrOGhxZEJhNWlaSVhQZ2lrZUJkRHd0RTdrX09tNA?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "안성탕면 (죽순 통조림 조합)",
+   "name_zh": "安城湯麵（加竹筍罐頭吃法）",
+   "brand": "농심",
+   "why_zh": "台灣掀起在安城湯麵加半罐竹筍的吃法，連竹筍罐頭都在部分店家賣到缺貨。",
    "category": "food",
    "keyword": "안성탕면",
    "news": [
-    {
-     "title": "“안성탕면에 대체 뭘 넣었길래?”…대만 마트서 품절 대란까지 부른 ‘이것’의 정체 - 데일리25",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00VVo2ZWJMSlc4aEo3dHdSWjRFOE9PdDZHY0lfRlRFbEpRRXRDSEtqbm8tN1ZvY3JtYVQ0RGhXLS1JRUxBSjVRd1lIUml0djJFc3RhR1RFU05FVmcwc3pWWVBaNkJCNmFIVGhsakZ3?oc=5"
-    },
     {
      "title": "\"반 캔 넣었더니 감칠맛 폭발\"…대만서 품절 대란 일으킨 안성탕면 - 아시아경제",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SZUhJOEJPckZtemdoT2lVWVNxcEgxUkNxWENobTJLcmwtYTdFLURVdmwxeXJodm9TTjNfcTlFc3RZbkEzbzJuZ2M3STVoVnBEUGJzTWcxdlctZWlRRGJsZQ?oc=5"
@@ -76,40 +90,76 @@
     {
      "title": "대만 사람들 '한국 라면'에 뭘 넣었길래…통조림까지 품절 [권용훈의 트렌드워치] - 한국경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CUWxSSWc3cXNhbXhDTlRPdTM3TGF3Qjg3OUU2WngySGhrWnQ2MjBaLVdPYjFNMHo5UzVQRUpNYUxoREFYTHVKYVJPNHdVbXFna0VraXV3eXUyUQ?oc=5"
+    },
+    {
+     "title": "대만서 뜬 안성탕면에 죽순 반 캔…일부 매장선 통조림 품절 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cTVzZ0VKcHMxb09rQ2c4bTYxa2cwa3I2MkduZElmbV95U21EM2pqSEVJSmRlZU1lbDZ0VHRDZVhjRm9hbDVLR2JuTzZaWDJBZnFXS056ZGZPQkREaG1SSllvSWhvUEI2cFNV?oc=5"
     }
    ]
   },
   {
-   "name_ko": "다이소 5000원 패딩조끼",
-   "name_zh": "Daiso 5000韓元羽絨背心",
-   "brand": "Daiso",
-   "why_zh": "新品上市6天線上售完，物超所值的冬季必備品",
-   "category": "fashion",
-   "keyword": "다이소 패딩조끼",
+   "name_ko": "두쫀쿠 / 버터떡 / 머랭롤",
+   "name_zh": "杜拜Q餅 / 奶油年糕 / 蛋白霜捲",
+   "brand": "각 디저트 업체·편의점",
+   "why_zh": "SNS帶動的甜點風潮，從杜拜Q餅接力到奶油年糕、蛋白霜捲，成為2026年話題甜點。",
+   "category": "food",
+   "keyword": "두쫀쿠 버터떡 머랭롤",
    "news": [
     {
-     "title": "“5000원에 이 정도?”…‘품절대란’ 다이소 패딩조끼 입어보니[득템기] - 이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNEp5OWV1ZmdQTUhRWHZkalR6YWVXc0hsZ0Jybm1jNHdIbjRiRUhSQ1p0SS1vNUdhVlFqQzFzU2Nvd0Fja0tZd2dXbXc0TVNFV2hqaDZlUWtrUFo5WWFpUUJvaWYxWHViQW5EbnZDcU5EaEZDbl9LLUdvUWlxWTA0bQ?oc=5"
+     "title": "두쫀쿠 열풍 식기도 전에 버터떡…SNS가 바꾼 먹거리 유행 공식 - 전남일보|진일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TOGhDTzhEVHNiX2Z5aUNUb1ZHUkJHYVJBelpyaXVVWGdvUHJkYUs4NHhoOVZ5VjRnT3NKUWl1VTZ1cW13MDJxTHlmRE5VNTdtazA5RFRYU05iM2RQV1pseEhfVktiTFh6dEVCZW4xWQ?oc=5"
     },
     {
-     "title": "지금 안 사면 또 품절…다이소서 1만 명 넘게 쟁여둔 '품절 대란템' - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hTTVTLV95YXFUakdWSW4taFNlUUNDU2YtRjM3Y0N6WTJyVmtEM3l5bUN6WUFDMmo1U19RdGgtTUhoV09Dems5SjVYNFNFT3pTYTZwTGJn?oc=5"
+     "title": "두쫀쿠·과일찹쌀떡 이어 머랭롤까지 '디저트 열풍'[다사다난 식품업계③] - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hTEdrQ01KX0hhcGRoWWtTOXBiV1psOHlOWnRUOEZuQjdSOHZtc2pWMDlveklxLVhXMVlxLXhGT0N4WEV0STFTRXpFbWhESGxQQTRSRFhSb0hOeHU5X0ZHNNIBeEFVX3lxTE9oZlZXWUVCQ2dKbkdkRnhuN1pJMkhOOFQweDNCdGYwYTJzNDR0Z0FiNmN0M29pVThaYm5vS2pfWVZlUlNDTnBjV19vWS1oa05LcFZCam9aU0JHa0gxZ3pCMk5ZRnZxbTJObGtHajl4STNEbEdWRUwwNg?oc=5"
     },
     {
-     "title": "미용실 갈 일 줄겠네…다이소에 오늘 재입고된 5000원짜리 ‘품절템’ 정체 - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nMC1DNkpSenZGNEktcjUyVDVvTlhmYktyanZSUkR1aHZILUdtSDAzenVkWksxeEpVMkd3aWxBbF9wdGhUN1hBbjd3c0Z2RVJza01DaWJB?oc=5"
+     "title": "두쫀쿠·버터떡·머랭롤까지, 2026년 유통가 달군 SNS 디저트 - Dosya Haber",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EU2NHRGMwYUhwMjBSQjB2VnNVdllGcENyc1p4MG5YMWg2X3pnQXNwdlNxb0dicFN3YzdHN2ctcUQ2eWRtWm5yOUNFSHRqYWJfRVZZVW5zZUpYX3pQOU13T0F0N1BON2VvYzNjYw?oc=5"
     },
     {
-     "title": "겨울철 자기 전에 딱...다이소가 5000원에 출시한 신상, 벌써 품절 떴다 - 위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54ald0ZGFScm8xajRhcXVvTTJhTUJQNEdxQk5yNV9KdVptcDdPTE9oRUxySDJPVUFiR1VBTjE0c3VpX0pJbDRmeENrX0tMSGE4WVRwOV93?oc=5"
+     "title": "[2026 유통 결산]두쫀쿠에서 머랭롤까지…’디저트 경쟁’ - 네이트뷰",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MOV9TUFFaN21ONnFWYVBCWXYxZ3hzNXpTTDNoN1gza0REUHlzWlhXWUtiTjk4LWctRFlMT1BHXzBDcmJQTG9RMmtwWDFzcXlC0gFWQVVfeXFMTjcxMUFCMVphZFljZktwUjBvLW05bEktakxYT2gwOFJKSUJwVkFRWWNWOUpWTXpiTlQ1dUs1ZlplWVFQR2dadnNRU0hIU09Nd1hmTmVMcmc?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "성심당 딸기시루",
+   "name_zh": "聖心堂 草莓蛋糕（딸기시루）",
+   "brand": "성심당",
+   "why_zh": "聖誕檔期引發搶購大亂，民眾不惜大排長龍購買。",
+   "category": "food",
+   "keyword": "성심당 딸기시루",
+   "news": [
+    {
+     "title": "“큰돈 마다치 않는 한국인들”…성심당 ‘딸기시루 대란’ [잇슈 키워드] - KBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01c01NT002MHZmSnkwSVlCWFdoZWZwSExZMGFKNXdxSUNlZGVCWUo1MEh2eDd4Uk8teFFYR19FQU45bEhhemEwVTdvLUZleGNfbVFGenExTGppMW8?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "치이카와 굿즈 (햄버거 피규어)",
+   "name_zh": "吉伊卡哇 聯名周邊（漢堡店公仔）",
+   "brand": "햄버거 프랜차이즈",
+   "why_zh": "為了拿到吉伊卡哇公仔，凌晨就有人排隊，甚至有人把漢堡丟掉只要贈品。",
+   "category": "kids",
+   "keyword": "치이카와 굿즈",
+   "news": [
+    {
+     "title": "‘치이카와’ 피규어가 뭐라고…굿즈 챙기려 멀쩡한 햄버거 버리는 사람들 - 더스쿠프",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uQUQydTNiYUZqTlR2Y0cxSmxKLTVCYVhQM05PZlhwWFNQNm5pbnBycTY2ZS1NbnlDbktzNDg5Z2c2M2NvM2xGWHZGRVdTVUFkc2N1T3B6VjV1TzNCZ3RjeUVLVDB2Wnp3eXV5dFJR?oc=5"
+    },
+    {
+     "title": "[기획] 캐릭터 IP 경쟁…햄버거집 새벽 줄 세우고, 백화점 1층 꿰찼다 - 매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WWHVvY3c4ZG5hc3hRZ29XY0lyYWxqVVFyY0JIODVmZ1BIeWZWQUR6bDFKTjRuWUVzQlNId0Q5Zlg1bWNjT29TVDI4cU5Vb0RjQ2VuM1N1dWFhRTJ2bjc1TkZ4Mk0?oc=5"
     }
    ]
   },
   {
    "name_ko": "온그리디언츠 딸기라떼로션",
-   "name_zh": "On Greediants 草莓拿鐵乳液",
-   "brand": "On Greediants",
-   "why_zh": "性水popup爆紅商品，12月28日進駐Olive Young線上商城",
+   "name_zh": "On Ingredients 草莓拿鐵乳液",
+   "brand": "온그리디언츠",
+   "why_zh": "聖水洞快閃店就賣到缺貨，28日進駐Olive Young線上商城首發特價。",
    "category": "beauty",
    "keyword": "온그리디언츠 딸기라떼로션",
    "news": [
@@ -128,84 +178,10 @@
    ]
   },
   {
-   "name_ko": "뚜레쥬르 첫눈에 반했곰 케이크",
-   "name_zh": "Tous Les Jours 一見傾心熊蛋糕",
-   "brand": "Tous Les Jours",
-   "why_zh": "聖誕節預約銷售排名第一，限定款禮物卡引發討論",
-   "category": "food",
-   "keyword": "뚜레쥬르 곰 케이크",
-   "news": [
-    {
-     "title": "뚜레쥬르 ‘첫눈에 반했곰’ 사전예약 1위…‘짠! 눈사람’ 기프티콘 2000원 추가금 논란 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RSHBvYWJIVHpIVDJEeXRZaHJGNUtVd2RlS2NDcHp5VTA5ZjZBWEhBUXhNSmxsZHZYbzNOTlZQU0dWS3JvTEpPdjJLSDMtUjV4a3MxNXBvMEtwRUdrRjNJdDF1T0padXRaSG5J?oc=5"
-    },
-    {
-     "title": "뚜레쥬르 곰 케이크 예약 선두…투썸은 ‘스초생’ 1위 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpSnZaU0ZpUjVadkpmYWg3TlB3R3M3UHhKaU9xUTB0Zm1NRGw3T3IzemZLZzVUSXZyWEwxdGx1dWxEbEctMy1PT3JlS3ZmM0RxSVNHakJ4OTFiOW5Yamh5ZF9YT25uTlhSNGtV?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "세븐일레븐 헬로키티 티라미수",
-   "name_zh": "7-11 Hello Kitty 提拉米蘇",
-   "brand": "GS25/CU/Emart24",
-   "why_zh": "預約分2萬個完售，便利商店聯名限定商品",
-   "category": "food",
-   "keyword": "헬로키티 티라미수",
-   "news": [
-    {
-     "title": "세븐일레븐 헬로키티 티라미수 예약분 2만개 완판…현장 판매 중 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSi1FSDh3OVhXN0RmSllPa3JacXoycXZhNXJxdVhmUVMwUFEzcUtybERVQjFydWkzQWhDajBkYi11WnNQVEVOQkdpTlJ5YWJTNm9jNV9xMEVobmRUbmhhMmlPMUdJM055U19z?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "세븐일레븐 헬로키티 다이어리",
-   "name_zh": "7-11 Hello Kitty 日記本",
-   "brand": "便利商店聯名",
-   "why_zh": "一週內銷售6萬個完售，12月23日推出第二批",
-   "category": "other",
-   "keyword": "헬로키티 다이어리",
-   "news": [
-    {
-     "title": "일주일 만에 6만 개 완판, 세븐일레븐 헬로키티 다이어리 23일 2차 출시 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Sk80cllhd3NNN05iTTc2MTFHZnVweWM3cG1ndUVDS05uUkRRV1JpNnEyaEdvU3d3TTRrUzdtVkp2Zy1zZ1NNZmJBNkhoU29HandfRnh6TmFXQTV4eUU4ZVNjM05NeUhFMzZV?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "클리오 해리포터 한정판 27종",
-   "name_zh": "CLIO 哈利波特限定版 27款",
-   "brand": "CLIO",
-   "why_zh": "與Harry Potter聯名彩妝組合，12月31日在Olive Young上市",
-   "category": "beauty",
-   "keyword": "클리오 해리포터",
-   "news": [
-    {
-     "title": "도비 양말이 파우치로… 클리오 해리포터 27종, 31일 올리브영 출시 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Jcksyb0ttVUM5MTBud0wwTGdDTGRNb296UmVHR2loOXJxWHh4a2VZbl93S01lNlFfWHpIUEx3TERwWTVNNk5KcUpJNVB4aUliRG5QbGVCVzBycklfeWpHYXA4RnNiQ0pyQzA0?oc=5"
-    }
-   ]
-  },
-  {
-   "name_ko": "LG생활건강 비욘드·유시몰 해리포터 한정판",
-   "name_zh": "LG生活健康 Beyond·U.si.mol Harry Potter限定版",
-   "brand": "LG生活健康",
-   "why_zh": "Harry Potter霍格沃茲學院概念限定版美妝",
-   "category": "beauty",
-   "keyword": "비욘드 해리포터",
-   "news": [
-    {
-     "title": "LG생활건강 비욘드·유시몰, 해리포터 한정판 출시…호그와트 기숙사 콘셉트 입혔다 - 나눔경제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9abW9vaGJjM1FVYngtOXVRNkJwUDZacGxRcm54VGF1QWNOajNraklZd1dkSXN2UzkxSmtWQk10ZnFFYjBwcWV3UTZ5d2xJblJKMkVxcWNyZ0lXS0c0clp5QXNKUmVSanNLN1o0Ug?oc=5"
-    }
-   ]
-  },
-  {
    "name_ko": "모다모다 블랙샴푸10",
-   "name_zh": "MODAMODA 黑色洗髮露10",
-   "brand": "MODAMODA",
-   "why_zh": "12月Olive Young特賣銷售成長200%，品牌旗下產品缺貨",
+   "name_zh": "modamoda 黑色洗髮精10",
+   "brand": "모다모다",
+   "why_zh": "12月Olive Young特賣業績比上一檔增加200%，商品出現缺貨。",
    "category": "beauty",
    "keyword": "모다모다 블랙샴푸",
    "news": [
@@ -228,10 +204,38 @@
    ]
   },
   {
+   "name_ko": "클리오 해리포터 컬렉션",
+   "name_zh": "CLIO 哈利波特聯名彩妝",
+   "brand": "클리오 / 올리브영",
+   "why_zh": "推出27款哈利波特聯名商品，多比（Dobby）襪子造型化妝包引發話題，31日在Olive Young上市。",
+   "category": "beauty",
+   "keyword": "클리오 해리포터",
+   "news": [
+    {
+     "title": "도비 양말이 파우치로… 클리오 해리포터 27종, 31일 올리브영 출시 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Jcksyb0ttVUM5MTBud0wwTGdDTGRNb296UmVHR2loOXJxWHh4a2VZbl93S01lNlFfWHpIUEx3TERwWTVNNk5KcUpJNVB4aUliRG5QbGVCVzBycklfeWpHYXA4RnNiQ0pyQzA0?oc=5"
+    }
+   ]
+  },
+  {
+   "name_ko": "세븐일레븐 헬로키티 티라미수",
+   "name_zh": "7-11 Hello Kitty 提拉米蘇",
+   "brand": "세븐일레븐",
+   "why_zh": "預購的2萬個全數售完，現場銷售也同樣搶手。",
+   "category": "food",
+   "keyword": "헬로키티 티라미수",
+   "news": [
+    {
+     "title": "세븐일레븐 헬로키티 티라미수 예약분 2만개 완판…현장 판매 중 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSi1FSDh3OVhXN0RmSllPa3JacXoycXZhNXJxdVhmUVMwUFEzcUtybERVQjFydWkzQWhDajBkYi11WnNQVEVOQkdpTlJ5YWJTNm9jNV9xMEVobmRUbmhhMmlPMUdJM055U19z?oc=5"
+    }
+   ]
+  },
+  {
    "name_ko": "삼성 AI 안경",
-   "name_zh": "Samsung AI眼鏡",
-   "brand": "Samsung",
-   "why_zh": "新品部分缺貨，預約購買門市從原本擴大到13家",
+   "name_zh": "三星 AI 眼鏡",
+   "brand": "삼성",
+   "why_zh": "部分款式缺貨，預約購買門市擴大到明洞、板橋等13間。",
    "category": "tech",
    "keyword": "삼성 AI 안경",
    "news": [
@@ -242,56 +246,44 @@
    ]
   },
   {
-   "name_ko": "이마트 포켓몬카드",
-   "name_zh": "E-mart 寶可夢卡牌",
-   "brand": "E-mart",
-   "why_zh": "App販售2000盒10分鐘完售，造成系統接續錯誤",
-   "category": "other",
-   "keyword": "포켓몬카드",
+   "name_ko": "다이소 3000원 리들샷 (VT)",
+   "name_zh": "大創 3000韓元 Reedle Shot 精華",
+   "brand": "VT / 다이소",
+   "why_zh": "在大創爆紅後，品牌首度進軍美國藥妝通路。",
+   "category": "beauty",
+   "keyword": "VT 리들샷",
    "news": [
     {
-     "title": "이마트앱 포켓몬카드 2000개 10분 완판, 접속 오류에 사과 - https://www.diarypoint.com/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HSUQ0RnA3S1BpcjlTdDh0VzdWdTU5ODFGS0FlbUJLaTJ5SmEwR3dueGROdEZBZEFvZmNZWHpiWGhtMDBqQWI4TmpfLWlaaFIyZS1hZ1liMTJ6enVIREdOWlFDazZsbmE4aVc4?oc=5"
+     "title": "다이소서 뜬 '3000원 리들샷'…브이티, 美 약국 첫 진출 - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55WXBSVm5EVXJMTGpKU1drVFpELURBVk1WQW1UQm1odlpZUk5SUVYxeWlsT1dsWl9wd2RmX0N5MG5KQnpuNktNdVRKZkZpc1NwVGFwc1ZVWlhySDdBRzJZd9IBeEFVX3lxTE80N0M1dmxib19zd2dmb3FPUWhRbHJaVVFaOXB0cHgwWkZjRnM3bS1pWHhUamJqV2tGcDd0MUhrOGxWSmZaTmUwT0RBUkl2cGlndFpLVDhLU2dYcWs2Uy1lNTE1UzRDTm10dndTbXpnYS1pQmR3LVdsVw?oc=5"
     }
    ]
   },
   {
-   "name_ko": "대상 종가 매운실비김치",
-   "name_zh": "CJ Jongga 辣實比泡菜",
-   "brand": "CJ Jongga",
-   "why_zh": "瞄準美國K食品辛辣風潮，推出2款新品",
-   "category": "food",
-   "keyword": "실비김치",
+   "name_ko": "다이소 5000원 전동 청소솔",
+   "name_zh": "大創 5000韓元電動清潔刷",
+   "brand": "다이소",
+   "why_zh": "賣到缺貨，消費者用商品編號查詢庫存。",
+   "category": "living",
+   "keyword": "다이소 전동 청소솔",
    "news": [
     {
-     "title": "대상 종가, 美 매운맛 열풍 공략…‘매운실비김치’ 2종 출시 - 매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KYVo4NUZ5MERjbFZOMTFhZlNJUnYwT2FEQlZTZ1J2b0VibkY5dkV2VlgtMGctSjlvWXp2YTZUNG0yXzR0U1Y0a2Nfal9iamZMOXhDbzBEMFN1RnlNWXZTX2FDUjA?oc=5"
-    },
-    {
-     "title": "K매운맛 열풍 타고…대상, 실비김치로 美 소비자 입맛 잡는다 - 글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYmN5RXNWMlowclRzWl9KOVpXZ1FfeGdVLUNHRmVyVkZTclhCNEhZVTc5YUFNZHlvOVRKNmthRXJhcmp3LXRBcXQtM0tvTTI0eHR5RzlXSnQydFBKUUlzU1lwV2owWVNvTHRtZHhiaFRQdzhSOW90VEZhQU1nam4tUGNOaFMwb1BlaEJB?oc=5"
-    },
-    {
-     "title": "미국서 부는 K-매운맛 열풍…대상 종가, ‘매운실비김치’ 2종 출시 - 푸드아이콘",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwSVE5MmlaN01zUHFialpMZFI4UDdkMExXbHloZFd2VlBHRlBULUZhMEk4ZWdqRkpWQ0ZGRk05bHluNGVhSHp3anVQMGltbGdZX1VZMFZvSVZJRmM4eGM0Rk9BWENNQ2s?oc=5"
-    },
-    {
-     "title": "대상 종가, 美서 실비김치 출시...K푸드 매운맛 열풍 공략 - 월요신문",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFeHBXdU9uQjhycGN0MjF1NThYa3k1OUQyNF9kbFI1V2gyaXJidFFFYUxvWk9HV0xZWmhyU1cyWjRRRTdwcDREMWZOb2VwdTVlczloSGVIS0FaVnJoNUl5ZEtwVWhBQVZmc2c?oc=5"
+     "title": "다이소 5000원 전동 청소솔 품절…품번 1075691로 재고 확인 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44OExSa01nRUwySVA1YnMxWEZUMEpUNkx4YllxZ3pldnRQSElvSWtjQ0VHby1VbzhuVHF2X2pkbF91UlZSSlQzM1VEajNhMHBkek9HQXdMc3d0MUlJUGxWLVNlU3o3MHRXTVo4?oc=5"
     }
    ]
   },
   {
-   "name_ko": "투썸플레이스 삼양 협업 베이커리",
-   "name_zh": "Twosome Place x Samyang聯名麵包",
-   "brand": "Twosome Place",
-   "why_zh": "與三養불닭聯名，乘著辣味熱潮推出新品",
+   "name_ko": "스타벅스 겨울 e-프리퀀시",
+   "name_zh": "星巴克冬季 e-Frequency 贈品",
+   "brand": "스타벅스",
+   "why_zh": "贈品售完，消費者尋找取消後補位的方法。",
    "category": "food",
-   "keyword": "투썸 삼양",
+   "keyword": "스타벅스 e프리퀀시",
    "news": [
     {
-     "title": "\"불닭 열풍 이어 피자빵까지\"...투썸플레이스, 삼양 협업 베이커리로 확대 - www.digitalchosunw.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sWXduZHU5alNTVGtUNDBoclZZb1hTRlNzTHYxWjF1dmVqcHJEemd4ZUlWTVJ2SVd0N0h1c3h1Z3RzVmFUYVg4ZDNVZFpnRVlhN0JYZlFlY09XWW56RTI1WFlhSHpJS1p4RVp3eFdGV3k0RHM?oc=5"
+     "title": "스타벅스 겨울 e-프리퀀시 품절됐다면…오전 7시 취소 대기 신청 방법 - https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9INWZTbmVOYXpwY2tvZHpPQzdoMk1haWxsakdqdnAxVTRmZmQyWDFGcjJqR25WNzZvT0Z2amJWZzI2QkNqZndmQnF5MURaZXBLTF9Sb1dPRF9DTV9Ja19LWlluWWZ6cDdTQWxr?oc=5"
     }
    ]
   }
